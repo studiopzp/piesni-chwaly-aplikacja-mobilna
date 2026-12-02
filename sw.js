@@ -1,7 +1,7 @@
 /* Service Worker – "Pieśni Chwały"
    Po dodaniu pieśni / zmianie plików ZWIĘKSZ numer wersji poniżej (v1 -> v2),
    aby telefony pobrały świeże dane. */
-const VERSION = 'piesni-chwaly-v4';
+const VERSION = 'piesni-chwaly-v5';
 
 // pliki aplikacji (ścieżki względne – działa pod /piesni-chwaly/)
 const CORE = ['./', 'index.html', 'piosenki.js', 'manifest.json', 'icon.svg'];

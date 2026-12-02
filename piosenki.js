@@ -20,14 +20,13 @@
 */
 const PIESNI = [
   {
-    id: "piesn-chwaly",
+    id: 1,
     numer: 1,
-    tytul: "Pieśń Chwały",
+    tytul: "Pieśń chwały w sercu mym rozbrzmiewa",
     kategoria: "glowny",
-    audio: "audio/cudowna-boza-laska.mp3",
-    pdf: "pdf/cudowna-boza-laska.pdf",
-    tekst: `
-1. [C]Pieśń chwały w sercu [F]mym rozbrzmie[C]wa
+    audio: "",
+    pdf: "",
+    tekst: `1. [C]Pieśń chwały w sercu [F]mym rozbrzmie[C]wa
 Jam dzieckiem [G]Bożym [C]jest
 Strumienie łask płyną [F]mi z bram nie[C]ba
 [C]Jam dzieckiem [G]Bożym [C]jest.
@@ -50,26 +49,18 @@ Niech rozniesie się wieść [F]ta i wśród świa[C]ta
 4. [C]Grzechy me już zmyte, pękły [F]więzy pie[C]kła.
 [C]Jam dzieckiem [G]Bożym [C]jest
 W próbach życia On da[F]je pokój z nie[C]ba
-[C]Jam dzieckiem [G]Bożym [C]jest.
-`
+[C]Jam dzieckiem [G]Bożym [C]jest.`
   },
   {
-    id: "radujcie-sie-w-panu",
+    id: 2,
     numer: 1,
-    tytul: "Radujcie się w Panu",
+    tytul: "Jesteśmy jednym ciałem",
     kategoria: "mlodziez",
-    audio: "audio/radujcie-sie-w-panu.mp3",
-    pdf: "pdf/radujcie-sie-w-panu.pdf",
-    tekst: `
-[C]Radujcie się w [G]Panu, [a]śpiewajcie [e]dziś,
-[F]Jezus jest [C]z nami, [d]On [G]daje nam [C]żyć!
-
-[C]Bóg dał nam słońce, [G]dał nam radość [a]swą,
-[F]w Jego ręku [C]jesteśmy [d]bez[G]piecz[C]ni.
-
-Ref:
-[C]Alleluja, [G/H]alleluja, [a]klaszczmy w dłonie [e]wraz,
-[F]Jezus [G]kocha [C]nas!
-`
+    audio: "",
+    pdf: "",
+    tekst: `1. [D]Jesteśmy [A]jednym cia[h]łem,
+[G]Jesteśmy [D]jedną ro[A]dziną,
+[D]Kochamy [A]się nawza[h]jem,
+[G]Bo Jezus [A]łączy [D]nas!`
   }
 ];

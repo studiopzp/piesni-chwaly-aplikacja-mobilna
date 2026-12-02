@@ -13,7 +13,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
 <script>
-  // motyw przed pierwszym rysowaniem (bez "mignięcia")
   try{var t=localStorage.getItem('theme');if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark');
   var b=localStorage.getItem('book');if(b==='mlodziez')document.documentElement.dataset.book=b;}catch(e){}
 </script>
@@ -50,7 +49,7 @@
   .grp span{color:var(--gold);min-width:2.6rem;font-variant-numeric:tabular-nums}
   .kbtn{padding:.42rem .58rem;border-radius:.55rem;font-weight:700;font-size:.82rem;border:1.5px solid var(--line);background:var(--card);color:var(--acc);transition:.15s}
   .kbtn[aria-pressed=true]{background:var(--primary);color:var(--hl);border-color:var(--gold)}
-  .lbl{font-size:.82rem;font-weight:600;color:var(--mute);margin-right:.35rem}
+  .lbl{font-size:.78rem;font-weight:600;color:var(--mute);margin-right:.4rem}
   .lyrics{font-size:var(--fs,18px);line-height:1.45;background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1rem .95rem}
   .vs{display:flex;gap:.75rem;margin-bottom:1rem}
   .vn{font-family:Merriweather,Georgia,serif;font-weight:700;color:var(--gold);min-width:1.6rem}
@@ -86,7 +85,6 @@
 </header>
 
 <main class="max-w-3xl mx-auto px-4 pb-10">
-  <!-- LISTA -->
   <section id="listView">
     <div class="relative my-4">
       <svg class="absolute left-4 top-1/2 -translate-y-1/2" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -99,7 +97,6 @@
     <div id="list"></div>
   </section>
 
-  <!-- PIEŚŃ -->
   <section id="songView" hidden>
     <button id="back" class="back">← Lista pieśni</button>
     <div class="flex items-center gap-4 mb-4">
@@ -119,7 +116,7 @@
           <span id="fsv">18</span>
           <button id="fp" aria-label="Większa czcionka">A+</button>
         </div>
-        <div class="grp" title="Automatyczne przewijanie podczas gry na gitarze">
+        <div class="grp" title="Automatyczne przewijanie dla gitarzysty">
           <button id="scBtn" aria-label="Automatyczne przewijanie" style="min-width:5.4rem">▶ Auto</button>
           <button id="scSpd" aria-label="Prędkość przewijania">1×</button>
         </div>
@@ -164,7 +161,6 @@ PIESNI.forEach(p=>{p._t=norm(p.tytul);p._n=norm(p.tytul+' '+strip(p.tekst))});
 
 let S={book:LS.get('book','glowny'),q:'',id:null,view:'tekst',capo:0,fs:+LS.get('fs',18)};
 
-/* ---------- motyw i śpiewnik ---------- */
 function syncMeta(){$('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--primary').trim();
   $('#theme').textContent=root.classList.contains('dark')?'☀︎':'☾'}
 $('#theme').onclick=()=>{const d=!root.classList.contains('dark');root.classList.toggle('dark',d);LS.set('theme',d?'dark':'light');syncMeta()};
@@ -172,7 +168,6 @@ function setBook(b){S.book=b;LS.set('book',b);root.dataset.book=b;
   $$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.book===b));syncMeta();renderList()}
 $$('.tab').forEach(t=>t.onclick=()=>{setBook(t.dataset.book);if(location.hash)location.hash='';else route()});
 
-/* ---------- lista i wyszukiwarka ---------- */
 function renderList(){
   const q=norm(S.q.trim()),toks=q.split(/\s+/).filter(Boolean),isNum=/^\d+$/.test(q),qn=q.replace(/^0+(?=\d)/,'');
   const items=PIESNI.filter(p=>p.kategoria===S.book).map(p=>{
@@ -190,13 +185,11 @@ function renderList(){
 $('#q').oninput=e=>{S.q=e.target.value;renderList()};
 $('#qx').onclick=()=>{S.q='';$('#q').value='';renderList();$('#q').focus()};
 
-/* ---------- akordy: kapodaster (notacja polska) ---------- */
 const SEM={C:0,D:2,E:4,F:5,G:7,A:9,H:11,B:10},NM=['C','C#','D','D#','E','F','F#','G','G#','A','B','H'];
 const MOD={'#':1,is:1,b:-1,es:-1},CR=/^([A-Ha-h])(#|b|is|es)?([^\/]*)(?:\/([A-Ha-h])(#|b|is|es)?)?$/;
 function note(l,m,n,keepCase){const x=NM[((SEM[l.toUpperCase()]+(MOD[m]||0)+n)%12+12)%12];return keepCase&&l===l.toLowerCase()?x.toLowerCase():x}
 function tc(c,n){const m=n&&c.match(CR);return m?note(m[1],m[2],n,true)+m[3]+(m[4]?'/'+note(m[4],m[5],n,false):''):c}
 
-/* ---------- auto-scroll ---------- */
 let scTimer=null,scIdx=0;
 const SC_SPD=[{l:'1×',px:1,ms:60},{l:'2×',px:1,ms:34},{l:'3×',px:2,ms:32}];
 function stopScroll(){if(scTimer){clearInterval(scTimer);scTimer=null}$('#scBtn').textContent='▶ Auto'}
@@ -208,7 +201,6 @@ function toggleScroll(){
 $('#scBtn').onclick=toggleScroll;
 $('#scSpd').onclick=()=>{scIdx=(scIdx+1)%SC_SPD.length;$('#scSpd').textContent=SC_SPD[scIdx].l;if(scTimer){stopScroll();toggleScroll()}};
 
-/* ---------- render tekstu ---------- */
 function lineHTML(line,chords,n){
   if(!chords||!/\[[^\]]*\]/.test(line))return `<div class="ln">${esc(strip(line))||'&nbsp;'}</div>`;
   const segs=[];let ch='';
@@ -258,7 +250,6 @@ $('#fm').onclick=()=>fs(-1);$('#fp').onclick=()=>fs(2);
 $$('.kbtn').forEach(b=>b.onclick=()=>{S.capo=+b.dataset.capo;renderSong()});
 $('#back').onclick=()=>{stopScroll();location.hash=''};
 
-/* ---------- odtwarzacz ---------- */
 const au=$('#au'),SP=[.75,1,1.25];let si=1;
 const fmt=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
 function loadAudio(p){
@@ -274,7 +265,6 @@ au.onended=()=>{$('#pp').textContent='▶'};
 $('#seek').oninput=e=>{if(au.duration)au.currentTime=(e.target.value/1000)*au.duration};
 $('#spd').onclick=()=>{si=(si+1)%SP.length;au.defaultPlaybackRate=au.playbackRate=SP[si];$('#spd').textContent=SP[si].toFixed(2).replace(/\.00$/,'.0')+'×'};
 
-/* ---------- routing ---------- */
 function route(){
   stopScroll();
   const h=decodeURIComponent(location.hash.replace(/^#\/?/,''));

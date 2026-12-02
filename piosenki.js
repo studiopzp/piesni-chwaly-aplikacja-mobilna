@@ -26,8 +26,8 @@ const PIESNI = [
     numer: 1,
     tytul: "Pieśń chwały w sercu mym rozbrzmiewa",
     kategoria: "glowny",
-    audio: "",
-    pdf: "",
+    audio: "audio/1.mp3",
+    pdf: "pdf/1.pdf",
     tekst: `
 1. [C]Pieśń chwały w sercu [F]mym rozbrzmie[C]wa
 Jam dzieckiem [G]Bożym [C]jest

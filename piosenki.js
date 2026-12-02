@@ -20,26 +20,37 @@
 */
 const PIESNI = [
   {
-    id: "cudowna-boza-laska",
+    id: "piesn-chwaly",
     numer: 1,
-    tytul: "Cudowna Boża łaska",
+    tytul: "Pieśń Chwały",
     kategoria: "glowny",
     audio: "audio/cudowna-boza-laska.mp3",
     pdf: "pdf/cudowna-boza-laska.pdf",
     tekst: `
-[G]Cudowna Boża [C]łaska, [G]jak słodki jest jej [G/H]głos,
-[G]ocaliła [C]mnie, grzesz[G]nika, [D]wyrwała [G]z ciemnych dróg.
-[G]Byłem zgu[C]biony, dziś [G]znalazłem [Em]dom,
-[G]byłem ślepy, [C]dziś widzę [D]Twój [G]blask.
+1. [C]Pieśń chwały w sercu [F]mym rozbrzmie[C]wa
+Jam dzieckiem [G]Bożym [C]jest
+Strumienie łask płyną [F]mi z bram nie[C]ba
+[C]Jam dzieckiem [G]Bożym [C]jest.
 
-[G]Ta łaska uczy [C]serce [G]bać się i ufać [G/H]Ci,
-[G]ona mnie ukoi, [C]gdy [G]wątpię [D]w mroku [G]dni.
-[G]Gdy trwoga mnie [C]ogarnia, [G]ona [Em]jest przy mnie,
-[G]Pan prowadzi [C]mnie [D]przez [G]noc.
+Ref. [C]Jam dzieckiem [F]Bożym [C]jest
+[a]Jam dzieckiem Bożym [G]jest
+[C]Jam Swe winy zmył u [F]życia zdro[C]ju
+[C]Jam dzieckiem [G]Bożym [C]jest.
 
-Ref:
-[C]Chwała Ci, [G]Panie, za [Em]łaskę Twą,
-[C]co mnie [D]prowadzi [G]wciąż.
+2. [C]Radość Bożych dzieci, Duch mój [F]w niebo wzla[C]ta
+Jam dzieckiem [G]Bożym [C]jest
+Niech rozniesie się wieść [F]ta i wśród świa[C]ta
+[C]Jam dzieckiem [G]Bożym [C]jest.
+
+3. [C]Niechaj święte życie [F]będzie świad[C]kiem
+[C]Jam dzieckiem [G]Bożym [C]jest
+[C]Jego łaska góruje nad [F]wszelkim mym bra[C]kiem
+[C]Jam dzieckiem [G]Bożym [C]jest.
+
+4. [C]Grzechy me już zmyte, pękły [F]więzy pie[C]kła.
+[C]Jam dzieckiem [G]Bożym [C]jest
+W próbach życia On da[F]je pokój z nie[C]ba
+[C]Jam dzieckiem [G]Bożym [C]jest.
 `
   },
   {

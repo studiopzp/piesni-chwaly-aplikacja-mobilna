@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pl" data-book="glowny">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pieśni Chwały</title>
+<meta name="description" content="Śpiewnik chrześcijański – Pieśni Chwały oraz pieśni dla dzieci i młodzieży">
+<meta name="theme-color" content="#1E293B">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<script>
+  // motyw przed pierwszym rysowaniem (bez "mignięcia")
+  try{var t=localStorage.getItem('theme');if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark');
+  var b=localStorage.getItem('book');if(b==='mlodziez')document.documentElement.dataset.book=b;}catch(e){}
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{--bg:#FAF8F5;--card:#FFFFFF;--ink:#2E2620;--mute:#7A6E64;--line:#E6DED2;--soft:#F4EEE4;
+    --primary:#1E293B;--on:#FAF8F5;--acc:#1E293B;--gold:#B45309;--hl:#F5C46B}
+  html[data-book=mlodziez]{--bg:#FFF8EC;--soft:#FFEED3;--line:#F2DDB9;--primary:#C2410C;--acc:#C2410C;--gold:#B45309;--hl:#FFE2A8}
+  html.dark{--bg:#15120F;--card:#1E1A16;--ink:#EDE5DA;--mute:#A39686;--line:#3A332B;--soft:#262019;--primary:#1E293B;--on:#F3EEE6;--acc:#E2E8F0;--gold:#F59E0B;--hl:#F5C46B}
+  html.dark[data-book=mlodziez]{--bg:#1A1411;--card:#241B16;--soft:#2D2119;--line:#47362A;--primary:#7C2D12;--acc:#FDBA74;--gold:#FBBF24;--hl:#FDE68A}
+  [hidden]{display:none!important}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);transition:background .25s,color .25s}
+  body.hp{padding-bottom:6.5rem}
+  .serif{font-family:Merriweather,Georgia,serif}
+  button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+  header{background:var(--primary);color:var(--on);padding-top:env(safe-area-inset-top)}
+  .tab{padding:.65rem .4rem;border-radius:.65rem;font-weight:600;font-size:.92rem;background:rgba(255,255,255,.08);color:var(--on);border:1px solid rgba(255,255,255,.22);transition:.2s}
+  .tab[aria-selected=true]{background:var(--bg);color:var(--acc);border-color:var(--gold);box-shadow:inset 0 -3px 0 var(--gold)}
+  .iconb{width:2.5rem;height:2.5rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);font-size:1.2rem;color:var(--on);background:rgba(255,255,255,.08)}
+  .search{width:100%;padding:1rem 3rem;font-size:1.05rem;border-radius:.9rem;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+  .search:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 25%,transparent)}
+  .num{display:grid;place-items:center;min-width:3rem;height:3rem;padding:0 .55rem;border-radius:.65rem;background:var(--primary);color:var(--hl);font-family:Merriweather,Georgia,serif;font-weight:900;font-size:1.25rem;border:2px solid var(--gold);flex:none}
+  .num.big{min-width:4rem;height:4rem;font-size:1.9rem;border-radius:.85rem}
+  .row{display:flex;align-items:center;gap:.9rem;padding:.7rem .9rem;background:var(--card);border:1px solid var(--line);border-radius:.85rem;margin-bottom:.5rem;color:var(--ink);text-decoration:none}
+  .row:hover,.row:active{border-color:var(--gold);background:var(--soft)}
+  .row .t{font-family:Merriweather,Georgia,serif;font-weight:700;color:var(--acc);line-height:1.3}
+  .back{color:var(--acc);font-weight:600;padding:.6rem 0}
+  .vtab{padding:.65rem .3rem;border-radius:.7rem;font-weight:600;font-size:.9rem;border:2px solid var(--line);background:var(--card);color:var(--mute)}
+  .vtab[aria-selected=true]{border-color:var(--gold);color:var(--acc);background:var(--soft)}
+  .grp{display:inline-flex;align-items:center;border:2px solid var(--line);border-radius:.75rem;background:var(--card);overflow:hidden}
+  .grp button,.grp span{padding:.5rem .85rem;font-weight:700;color:var(--acc);min-width:2.6rem;text-align:center}
+  .grp button:active{background:var(--soft)}
+  .grp span{color:var(--gold);min-width:3rem;font-variant-numeric:tabular-nums}
+  .lbl{font-size:.75rem;color:var(--mute);margin-right:.5rem}
+  .lyrics{font-size:var(--fs,18px);line-height:1.6;background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1rem}
+  .vs{display:flex;gap:.8rem;margin-bottom:1.2rem}
+  .vn{font-family:Merriweather,Georgia,serif;font-weight:700;color:var(--gold);min-width:1.7rem}
+  .chorus{border-left:4px solid var(--gold);background:var(--soft);padding:.6rem .9rem .5rem;border-radius:.2rem .8rem .8rem .2rem;margin:0 0 1.2rem 1.4rem;font-weight:500}
+  .cl{font-family:Merriweather,Georgia,serif;font-style:italic;color:var(--gold);font-size:.75em;text-transform:uppercase;letter-spacing:.1em}
+  .ln{margin:.1rem 0}
+  .ln.ch2{margin-top:.45rem}
+  .w{display:inline-block;white-space:nowrap;vertical-align:bottom}
+  .seg{display:inline-flex;flex-direction:column}
+  .ch{color:var(--gold);font-weight:700;font-size:.85em;line-height:1.35;padding-right:.45em}
+  .tx{white-space:pre}
+  .btn{display:inline-flex;align-items:center;gap:.4rem;padding:.8rem 1.2rem;border-radius:.75rem;font-weight:700;background:var(--primary);color:var(--hl);border:2px solid var(--gold);text-decoration:none}
+  .btn.o{background:transparent;color:var(--acc)}
+  .player{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;gap:.75rem;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));background:var(--primary);color:var(--on);border-top:3px solid var(--gold);box-shadow:0 -6px 18px rgba(0,0,0,.18)}
+  .pbtn{width:3rem;height:3rem;flex:none;border-radius:999px;background:var(--gold);color:#fff;font-size:1rem;font-weight:700}
+  .spd{flex:none;min-width:3.6rem;padding:.5rem .5rem;border-radius:.6rem;border:1px solid rgba(255,255,255,.4);font-weight:700;color:var(--hl)}
+  input[type=range]{accent-color:var(--gold);height:1.5rem}
+  iframe.pdf{width:100%;height:68vh;border:2px solid var(--line);border-radius:.8rem;background:#fff}
+  .empty{text-align:center;color:var(--mute);padding:2.5rem 1rem}
+</style>
+</head>
+<body>
+<header class="sticky top-0 z-30 shadow-md">
+  <div class="max-w-3xl mx-auto px-4 pt-3 pb-2 flex items-center justify-between">
+    <h1 class="serif text-xl sm:text-2xl font-bold tracking-wide">Pieśni <span style="color:var(--hl)">Chwały</span></h1>
+    <button id="theme" class="iconb" aria-label="Przełącz tryb jasny/ciemny" title="Tryb nocny">☾</button>
+  </div>
+  <nav class="max-w-3xl mx-auto px-4 pb-3 grid grid-cols-2 gap-2" role="tablist" aria-label="Śpiewniki">
+    <button class="tab" role="tab" data-book="glowny">Pieśni Chwały</button>
+    <button class="tab" role="tab" data-book="mlodziez">Dla dzieci i młodzieży</button>
+  </nav>
+  <div style="height:3px;background:var(--gold)"></div>
+</header>
+
+<main class="max-w-3xl mx-auto px-4 pb-10">
+  <!-- LISTA -->
+  <section id="listView">
+    <div class="relative my-4">
+      <svg class="absolute left-4 top-1/2 -translate-y-1/2" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" class="search" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Szukaj: numer, tytuł lub słowa pieśni…" aria-label="Szukaj pieśni">
+      <button id="qx" hidden aria-label="Wyczyść wyszukiwanie" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full" style="color:var(--mute)">
+        <svg class="mx-auto" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <div id="count" class="text-sm mb-2" style="color:var(--mute)"></div>
+    <div id="list"></div>
+  </section>
+
+  <!-- PIEŚŃ -->
+  <section id="songView" hidden>
+    <button id="back" class="back">← Lista pieśni</button>
+    <div class="flex items-center gap-4 mb-4">
+      <div id="sNum" class="num big"></div>
+      <h2 id="sTitle" class="serif text-2xl font-bold leading-snug" style="color:var(--acc)"></h2>
+    </div>
+    <div class="grid grid-cols-3 gap-2" role="tablist" aria-label="Widok pieśni">
+      <button class="vtab" role="tab" data-view="tekst">Tekst</button>
+      <button class="vtab" role="tab" data-view="akordy">Akordy</button>
+      <button class="vtab" role="tab" data-view="nuty">Nuty (PDF)</button>
+    </div>
+    <div id="tools" class="flex flex-wrap items-center justify-between gap-3 my-3">
+      <div class="grp"><button id="fm" aria-label="Mniejsza czcionka">A−</button><button id="fp" aria-label="Większa czcionka">A+</button></div>
+      <div id="trGrp" class="flex items-center" hidden>
+        <span class="lbl">Transpozycja</span>
+        <div class="grp"><button id="tm" aria-label="Półton niżej">−1</button><span id="tv">0</span><button id="tp" aria-label="Półton wyżej">+1</button><button id="t0" aria-label="Reset tonacji" title="Reset">0</button></div>
+      </div>
+    </div>
+    <article id="body" class="lyrics"></article>
+  </section>
+</main>
+
+<div id="player" class="player" hidden>
+  <audio id="au" preload="metadata"></audio>
+  <button id="pp" class="pbtn" aria-label="Odtwórz / pauza">▶</button>
+  <div class="flex-1 min-w-0">
+    <div id="pt" class="text-xs truncate mb-1" style="opacity:.85"></div>
+    <input id="seek" type="range" min="0" max="1000" value="0" class="w-full" aria-label="Pozycja">
+  </div>
+  <span id="clock" class="text-xs" style="font-variant-numeric:tabular-nums">0:00</span>
+  <button id="spd" class="spd" aria-label="Prędkość odtwarzania">1.0×</button>
+</div>
+
+<script src="piosenki.js"></script>
+<script>
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s), root=document.documentElement;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const LS={get:(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const norm=s=>s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const strip=t=>t.replace(/\[[^\]]*\]/g,'');
+PIESNI.forEach(p=>{p._t=norm(p.tytul);p._n=norm(p.tytul+' '+strip(p.tekst))});
+
+let S={book:LS.get('book','glowny'),q:'',id:null,view:'tekst',tr:0,fs:+LS.get('fs',18)};
+
+/* ---------- motyw i śpiewnik ---------- */
+function syncMeta(){$('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--primary').trim();
+  $('#theme').textContent=root.classList.contains('dark')?'☀︎':'☾'}
+$('#theme').onclick=()=>{const d=!root.classList.contains('dark');root.classList.toggle('dark',d);LS.set('theme',d?'dark':'light');syncMeta()};
+function setBook(b){S.book=b;LS.set('book',b);root.dataset.book=b;
+  $$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.book===b));syncMeta();renderList()}
+$$('.tab').forEach(t=>t.onclick=()=>{setBook(t.dataset.book);if(location.hash)location.hash='';else route()});
+
+/* ---------- lista i wyszukiwarka ---------- */
+function renderList(){
+  const q=norm(S.q.trim()),toks=q.split(/\s+/).filter(Boolean),isNum=/^\d+$/.test(q),qn=q.replace(/^0+(?=\d)/,'');
+  const items=PIESNI.filter(p=>p.kategoria===S.book).map(p=>{
+    let s=99;
+    if(!q)s=0;
+    else if(isNum&&String(p.numer)===qn)s=0;
+    else if(toks.every(t=>p._t.includes(t)))s=1;
+    else if(isNum&&String(p.numer).startsWith(qn))s=2;
+    else if(toks.every(t=>p._n.includes(t)))s=3;
+    return {p,s}}).filter(x=>x.s<99).sort((a,b)=>a.s-b.s||a.p.numer-b.p.numer||a.p.tytul.localeCompare(b.p.tytul,'pl'));
+  $('#count').textContent=q?`Znaleziono: ${items.length}`:`Pieśni: ${items.length}`;
+  $('#list').innerHTML=items.length?items.map(({p})=>`<a class="row" href="#/${encodeURIComponent(p.id)}"><span class="num">${p.numer}</span><span class="t flex-1">${esc(p.tytul)}</span>${p.audio?'<span title="Podkład audio" style="color:var(--gold)">♪</span>':''}</a>`).join(''):`<div class="empty">Brak pieśni pasujących do „${esc(S.q)}”.</div>`;
+  $('#qx').hidden=!S.q;
+}
+$('#q').oninput=e=>{S.q=e.target.value;renderList()};
+$('#qx').onclick=()=>{S.q='';$('#q').value='';renderList();$('#q').focus()};
+
+/* ---------- akordy: transpozycja (notacja polska) ---------- */
+const SEM={C:0,D:2,E:4,F:5,G:7,A:9,H:11,B:10},NM=['C','C#','D','D#','E','F','F#','G','G#','A','B','H'];
+const MOD={'#':1,is:1,b:-1,es:-1},CR=/^([A-Ha-h])(#|b|is|es)?([^\/]*)(?:\/([A-Ha-h])(#|b|is|es)?)?$/;
+function note(l,m,n,keepCase){const x=NM[((SEM[l.toUpperCase()]+(MOD[m]||0)+n)%12+12)%12];return keepCase&&l===l.toLowerCase()?x.toLowerCase():x}
+function tc(c,n){const m=n&&c.match(CR);return m?note(m[1],m[2],n,true)+m[3]+(m[4]?'/'+note(m[4],m[5],n,false):''):c}
+
+/* ---------- render tekstu ---------- */
+function lineHTML(line,chords,n){
+  if(!chords||!/\[[^\]]*\]/.test(line))return `<div class="ln">${esc(strip(line))||'&nbsp;'}</div>`;
+  const segs=[];let ch='';
+  for(const part of line.split(/(\[[^\]]*\])/)){
+    if(part[0]==='['&&part.endsWith(']')){if(ch)segs.push([ch,'']);ch=part.slice(1,-1).trim()}
+    else if(part!==''){segs.push([ch,part]);ch=''}
+  }
+  if(ch)segs.push([ch,'']);
+  let html='',w='';
+  for(const [c,t] of segs){
+    w+=`<span class="seg"><span class="ch">${c?esc(tc(c,n)):'&nbsp;'}</span><span class="tx">${t?esc(t):'&nbsp;'}</span></span>`;
+    if(/\s$/.test(t)){html+=`<span class="w">${w}</span>`;w=''}
+  }
+  return `<div class="ln ch2">${html+(w?`<span class="w">${w}</span>`:'')}</div>`;
+}
+function bodyHTML(p,chords){
+  let v=0;
+  return p.tekst.trim().split(/\n\s*\n/).map(b=>{
+    const lines=b.split('\n').map(l=>l.trim()).filter(Boolean);
+    const RE=/^ref(ren)?\.?:\s*/i,ref=RE.test(lines[0]);
+    if(ref){lines[0]=lines[0].replace(RE,'');if(!lines[0])lines.shift()}
+    const inner=lines.map(l=>lineHTML(l,chords,S.tr)).join('');
+    if(ref)return `<div class="chorus"><div class="cl">Refren</div>${inner}</div>`;
+    v++;return `<div class="vs"><div class="vn">${v}.</div><div>${inner}</div></div>`;
+  }).join('');
+}
+function renderSong(){
+  const p=PIESNI.find(x=>x.id===S.id);if(!p)return;
+  $('#sNum').textContent=p.numer;$('#sTitle').textContent=p.tytul;document.title=`${p.numer}. ${p.tytul} – Pieśni Chwały`;
+  $$('.vtab').forEach(t=>t.setAttribute('aria-selected',t.dataset.view===S.view));
+  const nuty=S.view==='nuty',ak=S.view==='akordy',body=$('#body');
+  $('#tools').hidden=nuty;$('#trGrp').hidden=!ak;
+  const sg=S.tr>0?'+'+S.tr:String(S.tr);$('#tv').textContent=sg;
+  body.style.setProperty('--fs',S.fs+'px');
+  if(nuty){
+    body.style.removeProperty('--fs');
+    body.innerHTML=p.pdf?`<div class="flex flex-wrap gap-2 mb-3"><a class="btn" href="${esc(p.pdf)}" download="${p.numer}-${esc(p.id)}.pdf">⬇ Pobierz PDF</a><a class="btn o" href="${esc(p.pdf)}" target="_blank" rel="noopener">Otwórz w nowej karcie</a></div><iframe class="pdf" src="${esc(p.pdf)}#view=FitH" title="Nuty: ${esc(p.tytul)}"></iframe><p class="text-xs mt-2" style="color:var(--mute)">Jeśli podgląd się nie wyświetla (np. na iPhonie), użyj przycisku „Otwórz w nowej karcie”.</p>`:`<div class="empty">Ta pieśń nie ma jeszcze nut w formacie PDF.</div>`;
+  }else body.innerHTML=bodyHTML(p,ak);
+}
+$$('.vtab').forEach(t=>t.onclick=()=>{S.view=t.dataset.view;renderSong()});
+const fs=d=>{S.fs=Math.max(14,Math.min(36,S.fs+d));LS.set('fs',S.fs);renderSong()};
+$('#fm').onclick=()=>fs(-2);$('#fp').onclick=()=>fs(2);
+const tr=d=>{S.tr=Math.max(-11,Math.min(11,S.tr+d));renderSong()};
+$('#tm').onclick=()=>tr(-1);$('#tp').onclick=()=>tr(1);$('#t0').onclick=()=>{S.tr=0;renderSong()};
+$('#back').onclick=()=>{location.hash=''};
+
+/* ---------- odtwarzacz ---------- */
+const au=$('#au'),SP=[.75,1,1.25];let si=1;
+const fmt=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+function loadAudio(p){
+  au.pause();
+  if(!p||!p.audio){au.removeAttribute('src');au.load();$('#player').hidden=true;document.body.classList.remove('hp');return}
+  au.src=p.audio;au.defaultPlaybackRate=au.playbackRate=SP[si];au.preservesPitch=true;
+  $('#pt').textContent=`${p.numer}. ${p.tytul}`;$('#seek').value=0;$('#clock').textContent='0:00';$('#pp').textContent='▶';
+  $('#player').hidden=false;document.body.classList.add('hp');
+}
+$('#pp').onclick=()=>au.paused?au.play().catch(()=>{}):au.pause();
+au.onplay=()=>$('#pp').textContent='❚❚';au.onpause=()=>$('#pp').textContent='▶';au.onended=()=>$('#pp').textContent='▶';
+au.ontimeupdate=()=>{if(au.duration)$('#seek').value=au.currentTime/au.duration*1000;$('#clock').textContent=fmt(au.currentTime)+' / '+fmt(au.duration)};
+au.onloadedmetadata=()=>$('#clock').textContent='0:00 / '+fmt(au.duration);
+au.onerror=()=>{if(au.getAttribute('src'))$('#pt').textContent='Brak pliku audio dla tej pieśni'};
+$('#seek').oninput=e=>{if(au.duration)au.currentTime=e.target.value/1000*au.duration};
+$('#spd').onclick=()=>{si=(si+1)%SP.length;au.defaultPlaybackRate=au.playbackRate=SP[si];$('#spd').textContent=SP[si].toFixed(2).replace(/0$/,'')+'×'};
+
+/* ---------- routing (#/id) ---------- */
+function route(){
+  const id=decodeURIComponent(location.hash.replace(/^#\/?/,'')),p=PIESNI.find(x=>x.id===id);
+  $('#songView').hidden=!p;$('#listView').hidden=!!p;
+  if(p){
+    if(p.kategoria!==S.book)setBook(p.kategoria);
+    if(S.id!==p.id){S.id=p.id;S.tr=0;loadAudio(p)}
+    renderSong();scrollTo(0,0);
+  }else{
+    if(S.id){S.id=null;loadAudio(null)}
+    document.title='Pieśni Chwały';renderList();
+  }
+}
+addEventListener('hashchange',route);
+setBook(S.book);$('#q').value='';route();
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+</script>
+</body>
+</html>

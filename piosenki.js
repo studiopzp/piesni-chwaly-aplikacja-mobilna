@@ -26,8 +26,8 @@ const PIESNI = [
     numer: 1,
     tytul: "Pieśń chwały w sercu mym rozbrzmiewa",
     kategoria: "glowny",
-    audio: "audio/1.mp3",
-    pdf: "pdf/1.pdf",
+    audio: "",
+    pdf: "",
     tekst: `
 1. [C]Pieśń chwały w sercu [F]mym rozbrzmie[C]wa
 Jam dzieckiem [G]Bożym [C]jest
@@ -53,6 +53,39 @@ Niech rozniesie się wieść [F]ta i wśród świa[C]ta
 [C]Jam dzieckiem [G]Bożym [C]jest
 W próbach życia On da[F]je pokój z nie[C]ba
 [C]Jam dzieckiem [G]Bożym [C]jest.
+`
+  },
+  {
+    id: 2,
+    numer: 2,
+    tytul: "Chociaż przychodzą dni",
+    kategoria: "glowny",
+    audio: "",
+    pdf: "",
+    tekst: `
+[C#m]Chociaż przychodzą dni, [E]
+[H]kiedy uciska nas świat [A]
+[C#m]Kiedy zniszczyć nas chce, [E]
+[H]kiedy cierpimy do łez [A]
+[C#m]Kiedy bezradność w nas aż [E]gdzieś do dna [H]przygnieść nas chce [A]
+[C#m]Kiedy wciąż nowy cios pozba[E]wia sił i [H]budzi w nas żal [A]
+otwórzmy oczy [H]na to że:
+
+Ref. Chrystus to [C#m]skarb w naczyniach [E]glinianych u[H]kryty
+By na nas się dziś obja[A]wiło, że nic z nas
+Ale [E]Bóg przeogromną ma [H]moc
+Mamy ten [C#m]skarb, więc nie dajmy [E]zwątpieniu w nas [H]żyć
+Bo choć człowiek zewnętrzny nisz[A]czeje
+To nasz [E]duch w każdym dniu odna[H]wia się
+Mamy ten [C#m]skarb!
+
+[C#m]Trochę udręki tej, [E]
+[H]do której dopuszcza Pan [A]
+[C#m]Wkrótce zakończy On [E]
+[H]i chwały zobaczę blask [A]
+[C#m]Jeśli nie zajmie nam [E]widzialny świat [H]otwartych serc [A]
+[C#m]Razem więc patrzmy tam gdzie [E]wieczność jest [H]choć nie widać jej [A]
+[A]Otwórzmy oczy [H]na to, że:
 `
   },
   {

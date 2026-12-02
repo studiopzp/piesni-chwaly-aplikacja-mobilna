@@ -89,6 +89,80 @@ Mamy ten [C#m]skarb!
 `
   },
   {
+    id: 3,
+    numer: 3,
+    tytul: "Przewyższa rozum",
+    kategoria: "glowny",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Prze[C]wyższa rozum [F]wielka [G]miłość [C]Twa,
+Mój Zba[F]wicielu, jed[C]nak [G]pragnę [C]ja
+Mi[G]łości Twej głę[Dm]biny [Am]wielkie [C]znać
+I z [G]nich do życia si[Dm]ły [Am]zdrój [F]i pokój w ser[G]ce [C]brać.
+
+2. Prze[C]wyższa słowa [F]wielka [G]miłość [C]Twa,
+Lecz ży[F]wych słów po[C]żąda [G]dusza [C]ma,
+Słów, któ[G]re wieść rados[Dm]ną [Am]niosą [C]tu,
+Że [G]Ty wyrywasz z nę[Dm]dzy, [Am]budzisz [F]z grzechowe[G]go [C]snu.
+
+3. [C]Przewyższa chwa[F]łę ziem[G]ską miłość [C]Twa,
+Lecz śpie[F]wać chwałę [C]pragnę [G]Tobie [C]ja,
+[G]Za miłość, która wzesz[Dm]ła w [Am]sercu [C]mym
+I [G]w nocy grzechu [Dm]mnie ol[Am]śniła jas[F]nym blas[G]kiem [C]swym.
+
+4. [C]Lecz jeśli nawet [F]na to [G]mnie nie [C]stać,
+Bym [F]cześć należną mógł [C]Ci [G]godnie [C]dać,
+Naczy[G]nie puste do [Dm]stóp [Am]niosę [C]Ci,
+[G]Strumieniem żywym, Panie, [Dm]pro[Am]szę, na[F]pełń ser[G]ce [C]mi!
+
+5. Mi[C]łości płomień za[F]pal w [G]piersi [C]mej,
+Bo źród[F]łem jesteś Ty [C]jedy[G]nie [C]jej;
+Prag[G]nienie wiarą [Dm]zaspo[Am]kajać [C]chcę,
+Od wszel[G]kich źródeł ziem[Dm]skich cał[Am]kiem od[F]wróć, Pa[G]nie [C]mię.
+
+6. Gdy Cie[C]bie kiedyś uj[F]rzę twa[G]rzą w [C]twarz,
+Mój Zba[F]wicielu, któ[C]ry ser[G]ce [C]znasz,
+To w pie[G]niach chcę mi[Dm]łości [Am]chwałę [C]wznieść
+I głę[G]bię jej [Dm]opiewać [Am]wciąż i [F]nieprzeb[G]raną [C]treść.
+`
+  },
+  // UWAGA: pieśń grana z kapodasterem 2. Akordy zapisane w oryginalnej tonacji
+  // (po transpozycji +2 półtony) – w widoku Akordy wybierz K2, aby zobaczyć chwyty.
+  {
+    id: 4,
+    numer: 4,
+    tytul: "Daj serce mi",
+    kategoria: "glowny",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Daj serce [F#m]mi dla chwały Twej,
+Co tchnie miłoś[Hm]cią tą, co tchnie mi[C#m]łością tą
+Bym pew[F#m]ny był tu łaski tej,
+Żem jest dzie[Hm]ciną Twą, żem jest dzie[C#m]ciną Twą.
+
+Ref. Daj serce [Hm]mi, jak Twe, daj serce mi [E]jak Twe,
+Serce [A]daj czyste, nowe, w wie[Hm]rze, miłości żywe,
+[E]daj serce [C#m]mi, jak [F#m]Twe!
+
+2. Daj serce [F#m]wierne, prawe mi,
+Co wie[Hm]rzyć, ufać chce , co wierzyć, u[C#m]fać chce
+Niech w nim [F#m]dla bliźnich miłość lśni,
+Co w służbę kła[Hm]dzie się, co w służbę kła[C#m]dzie się.
+
+3. Więc na wskroś od[F#m]nów serce me
+I mowę, [Hm]czyn i zmysł, i  mowę, [C#m]czyn i zmysł
+Daj, [F#m]Jezu, serce, jako Twe,
+By [Hm]życia zdrój zeń trysł, by [C#m]życia zdrój zeń trysł.
+
+4. Daj serce [F#m]mi, jak serce Twe,
+O, daj dla Twoich [Hm]chwał, o daj dla [C#m]Twoich chwał,
+Co zaw[F#m]sze z Tobą jedno jest,
+A [Hm]dosyć będę miał, a do[C#m]syć będę miał.
+`
+  },
+  {
     id: "radujcie-sie-w-panu",
     numer: 1,
     tytul: "Radujcie się w Panu",

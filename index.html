@@ -59,6 +59,8 @@
   .lyrics.ak .ch{line-height:1.15}
   .lyrics.ak .vs,.lyrics.ak .chorus{margin-bottom:.8rem}
   .lyrics{font-size:var(--fs,18px);line-height:1.6;background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1rem}
+  .werset{margin:0 0 .9rem;padding:.2rem .3rem .2rem 1rem;border-left:3px solid var(--gold);font-family:Merriweather,Georgia,serif;font-style:italic;font-size:calc(var(--fs,18px)*.85);line-height:1.55;color:var(--mute)}
+  .werset .ref{font-style:normal;font-weight:700;color:var(--gold);white-space:nowrap}
   .vs{display:flex;gap:.8rem;margin-bottom:1.2rem}
   .vn{font-family:Merriweather,Georgia,serif;font-weight:700;color:var(--gold);min-width:1.7rem}
   .chorus{border-left:4px solid var(--gold);background:var(--soft);padding:.6rem .9rem .5rem;border-radius:.2rem .8rem .8rem .2rem;margin:0 0 1.2rem 1.4rem;font-weight:500}
@@ -77,18 +79,34 @@
   input[type=range]{accent-color:var(--gold);height:1.5rem}
   iframe.pdf{width:100%;height:68vh;border:2px solid var(--line);border-radius:.8rem;background:#fff}
   .empty{text-align:center;color:var(--mute);padding:2.5rem 1rem}
+  .menu{position:absolute;left:1rem;top:calc(100% - .35rem);min-width:16rem;background:var(--card);border:2px solid var(--gold);border-radius:.9rem;box-shadow:0 14px 34px rgba(0,0,0,.28);overflow:hidden;z-index:60}
+  .menu button{display:block;width:100%;text-align:left;padding:.95rem 1.1rem;font-family:Merriweather,Georgia,serif;font-weight:700;color:var(--acc);border-bottom:1px solid var(--line)}
+  .menu button:last-child{border-bottom:0}
+  .menu button[aria-current=true]{background:var(--soft);color:var(--gold)}
+  .label{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold);margin:1.5rem 0 .55rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.1rem;margin-bottom:.9rem}
+  .card p{line-height:1.7;margin:0 0 .8rem}
+  .card p:last-child{margin-bottom:0}
+  .card a.mail{color:var(--acc);font-weight:700;text-decoration:underline;word-break:break-all}
+  .field{width:100%;padding:.75rem .9rem;border-radius:.7rem;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-size:1rem;margin:.25rem 0 .8rem}
+  .field:focus{outline:none;border-color:var(--gold)}
+  .bar{height:.6rem;border-radius:999px;background:var(--soft);overflow:hidden;margin:.8rem 0 .5rem}
+  .bar>div{height:100%;width:0;background:var(--gold);transition:width .15s}
+  .sig{font-family:Merriweather,Georgia,serif;font-style:italic;color:var(--acc);text-align:right}
 </style>
 </head>
 <body>
 <header class="sticky top-0 z-30 shadow-md">
-  <div class="max-w-3xl mx-auto px-4 pt-3 pb-2 flex items-center justify-between">
-    <h1 class="serif text-xl sm:text-2xl font-bold tracking-wide">Pieśni <span style="color:var(--hl)">Chwały</span></h1>
+  <div class="max-w-3xl mx-auto px-4 pt-3 pb-3 flex items-center gap-3 relative">
+    <button id="menuBtn" class="iconb" aria-label="Menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu">☰</button>
+    <h1 id="hTitle" class="serif text-xl sm:text-2xl font-bold tracking-wide flex-1 truncate">Pieśni Chwały</h1>
     <button id="theme" class="iconb" aria-label="Przełącz tryb jasny/ciemny" title="Tryb nocny">☾</button>
+    <nav id="menu" class="menu" role="menu" aria-label="Menu" hidden>
+      <button role="menuitem" data-go="glowny">Pieśni Chwały</button>
+      <button role="menuitem" data-go="mlodziez">Róża Sarońska</button>
+      <button role="menuitem" data-go="info">Informacje / Ustawienia</button>
+    </nav>
   </div>
-  <nav class="max-w-3xl mx-auto px-4 pb-3 grid grid-cols-2 gap-2" role="tablist" aria-label="Śpiewniki">
-    <button class="tab" role="tab" data-book="glowny">Pieśni Chwały</button>
-    <button class="tab" role="tab" data-book="mlodziez">Róża Sarońska</button>
-  </nav>
   <div style="height:3px;background:var(--gold)"></div>
 </header>
 
@@ -129,7 +147,37 @@
         <div class="grp capo" id="capoGrp"><button data-capo="0">0</button><button data-capo="1">K1</button><button data-capo="2">K2</button><button data-capo="3">K3</button><button data-capo="4">K4</button><button data-capo="5">K5</button><button data-capo="6">K6</button><button data-capo="7">K7</button></div>
       </div>
     </div>
+    <blockquote id="werset" class="werset" hidden></blockquote>
     <article id="body" class="lyrics"></article>
+  </section>
+  <!-- INFORMACJE / USTAWIENIA -->
+  <section id="infoView" hidden>
+    <div class="label">Informacje</div>
+    <div class="card">
+      <p><span style="color:var(--mute)">Kontakt do autora aplikacji:</span><br><a class="mail" href="mailto:doriankucharczyk2@gmail.com">doriankucharczyk2@gmail.com</a></p>
+    </div>
+    <div class="card">
+      <p>Słowo Boże wiele razy zachęca nas do oddawania chwały Bogu poprzez pieśni. Sama Księga Psalmów jest zbiorem 150 pieśni-modlitw, które odzwierciedlały doznania autorów w czasie ich pisania. Jedne zawierają błagania o ratunek w czasie próby, inne dziękczynienie, jeszcze inne swoją treścią przepowiadają wydarzenia, które mają nadejść setki lat później.</p>
+      <p>Obserwując mnogość pieśni śpiewanych przez ludzi wierzących, a także samych śpiewników postanowiliśmy zebrać te najlepsze i najcenniejsze. W śpiewniku tym znajdują się pieśni znane i kochane przez chrześcijan w Polsce od wielu lat, pieśni, które zostały już dawno zapomniane (a ich słowa są wielce wartościowe), a także takie pieśni, które nie miały dotąd odpowiedników w języku polskim, a były np. napisane przez tych samych autorów. O wyborze pieśni decydowała przede wszystkim treść, ale także świadectwo życia Braci i Sióstr (o ile znamy ich nazwiska), którzy te pieśni z natchnienia Ducha Bożego pisali. Z troski o najmłodszych jak i o starsze dzieci, nie zapomnieliśmy dać też pieśni, które one mogą też śpiewać. Pieśni te zawarliśmy w osobnym śpiewniczku o nazwie „Róża Sarońska”, tak więc jeden egzemplarz zawiera dwa śpiewniki.</p>
+      <p>Śpiewnik tworzymy z modlitwą, by te pieśni gdziekolwiek będą rozbrzmiewać, były chwałą dla naszego Pana i Zbawiciela – Jezusa Chrystusa jak i błogosławieństwem dla kochających go z całego serca, czego serdecznie życzy</p>
+      <p class="sig">Redakcja i autor aplikacji</p>
+    </div>
+    <div class="card">
+      <label for="cMsg" class="serif font-bold" style="color:var(--acc)">Napisz do autora</label>
+      <textarea id="cMsg" class="field" rows="4" placeholder="Twoja wiadomość (uwagi, poprawki, pytania)…"></textarea>
+      <input id="cMail" class="field" type="email" placeholder="Twój e-mail (opcjonalnie, aby mógł odpowiedzieć)" autocomplete="email">
+      <button id="cSend" class="btn">✉ Wyślij wiadomość</button>
+      <p class="text-xs" style="color:var(--mute);margin-top:.7rem">Przycisk otworzy Twoją aplikację pocztową z gotową wiadomością.</p>
+    </div>
+    <div class="label">Ustawienia</div>
+    <div class="card">
+      <div class="serif font-bold mb-1" style="color:var(--acc)">Praca offline</div>
+      <p>Zapisz cały śpiewnik na tym urządzeniu, aby działał bez internetu.</p>
+      <button id="offBtn" class="btn">⬇ Zapisz cały śpiewnik offline</button>
+      <div class="bar" id="offBar" hidden><div id="offFill"></div></div>
+      <p id="offStatus" class="text-sm" style="color:var(--mute);margin-top:.7rem"></p>
+      <button id="offClear" class="abtn" hidden>Usuń zapisane dane offline</button>
+    </div>
   </section>
 </main>
 
@@ -159,9 +207,23 @@ let S={book:LS.get('book','glowny'),q:'',id:null,view:'tekst',capo:0,fs:+LS.get(
 function syncMeta(){$('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--primary').trim();
   $('#theme').textContent=root.classList.contains('dark')?'☀︎':'☾'}
 $('#theme').onclick=()=>{const d=!root.classList.contains('dark');root.classList.toggle('dark',d);LS.set('theme',d?'dark':'light');syncMeta()};
-function setBook(b){S.book=b;LS.set('book',b);root.dataset.book=b;
-  $$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.book===b));syncMeta();renderList()}
-$$('.tab').forEach(t=>t.onclick=()=>{setBook(t.dataset.book);if(location.hash)location.hash='';else route()});
+const TITLES={glowny:'Pieśni Chwały',mlodziez:'Róża Sarońska'};
+function setTitle(){
+  const info=location.hash==='#info';
+  $('#hTitle').textContent=info?'Informacje / Ustawienia':TITLES[S.book];
+  $$('#menu button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.go===(info?'info':S.book))));
+}
+function setBook(b){S.book=b;LS.set('book',b);root.dataset.book=b;syncMeta();renderList();setTitle()}
+const menu=$('#menu'),menuBtn=$('#menuBtn');
+const closeMenu=()=>{menu.hidden=true;menuBtn.setAttribute('aria-expanded','false')};
+menuBtn.onclick=e=>{e.stopPropagation();const o=menu.hidden;menu.hidden=!o;menuBtn.setAttribute('aria-expanded',String(o))};
+document.addEventListener('click',e=>{if(!e.target.closest('#menu'))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+$$('#menu button').forEach(b=>b.onclick=()=>{
+  closeMenu();const k=b.dataset.go;
+  if(k==='info'){if(location.hash!=='#info')location.hash='info';else route()}
+  else{setBook(k);if(location.hash)location.hash='';else route()}
+});
 
 /* ---------- lista i wyszukiwarka ---------- */
 function renderList(){
@@ -175,7 +237,7 @@ function renderList(){
     else if(toks.every(t=>p._n.includes(t)))s=3;
     return {p,s}}).filter(x=>x.s<99).sort((a,b)=>a.s-b.s||a.p.numer-b.p.numer||a.p.tytul.localeCompare(b.p.tytul,'pl'));
   $('#count').textContent=q?`Znaleziono: ${items.length}`:`Pieśni: ${items.length}`;
-  $('#list').innerHTML=items.length?items.map(({p})=>`<a class="row" href="#/${encodeURIComponent(p.id)}"><span class="num">${p.numer}</span><span class="t flex-1">${esc(p.tytul)}</span>${p.audio?'<span title="Podkład audio" style="color:var(--gold)">♪</span>':''}</a>`).join(''):`<div class="empty">Brak pieśni pasujących do „${esc(S.q)}”.</div>`;
+  $('#list').innerHTML=items.length?items.map(({p})=>`<a class="row" href="#/${encodeURIComponent(p.id)}"><span class="num">${p.numer}</span><span class="t flex-1">${esc(p.tytul)}</span>${p.audio?'<span title="Podkład audio" style="color:var(--gold)">♪</span>':''}</a>`).join(''):`<div class="empty">${q?`Brak pieśni pasujących do „${esc(S.q)}”.`:`Pieśni z „${TITLES[S.book]}” pojawią się tu wkrótce.`}</div>`;
   $('#qx').hidden=!S.q;
 }
 $('#q').oninput=e=>{S.q=e.target.value;renderList()};
@@ -223,6 +285,10 @@ function renderSong(){
   $('#tools').hidden=nuty;$('#trGrp').hidden=!ak;if(nuty)asStop();
   $$('#capoGrp button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.capo===S.capo));
   $('#fsv').textContent=S.fs;body.classList.toggle('ak',ak);
+  const wv=$('#werset'),wm=(p.werset||'').trim().match(/^([\s\S]*?)\s*(?:\(([^()]*)\))?$/);
+  wv.hidden=nuty||!wm||!wm[1];
+  if(!wv.hidden){wv.style.setProperty('--fs',S.fs+'px');
+    wv.innerHTML=`<span>„${esc(wm[1].replace(/^[„"“”]+|[„"“”]+$/g,''))}”</span>`+(wm[2]?` <span class="ref">(${esc(wm[2])})</span>`:'')}
   body.style.setProperty('--fs',S.fs+'px');
   if(nuty){
     body.style.removeProperty('--fs');
@@ -256,7 +322,7 @@ const au=$('#au'),SP=[.75,1,1.25];let si=1;
 const fmt=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
 function loadAudio(p){
   au.pause();
-  if(!p||!p.audio){au.removeAttribute('src');au.load();$('#player').hidden=true;document.body.classList.remove('hp');return}
+  if(!p||!(p.audio||'').trim()){au.removeAttribute('src');au.load();$('#player').hidden=true;document.body.classList.remove('hp');return}
   au.src=p.audio;au.defaultPlaybackRate=au.playbackRate=SP[si];au.preservesPitch=true;
   $('#pt').textContent=`${p.numer}. ${p.tytul}`;$('#seek').value=0;$('#clock').textContent='0:00';$('#pp').textContent='▶';
   $('#player').hidden=false;document.body.classList.add('hp');
@@ -271,6 +337,12 @@ $('#spd').onclick=()=>{si=(si+1)%SP.length;au.defaultPlaybackRate=au.playbackRat
 
 /* ---------- routing (#/id) ---------- */
 function route(){
+  if(location.hash==='#info'){
+    asStop();if(S.id!==null){S.id=null;loadAudio(null)}
+    $('#songView').hidden=true;$('#listView').hidden=true;$('#infoView').hidden=false;
+    document.title='Informacje – Pieśni Chwały';setTitle();renderOffline();scrollTo(0,0);return;
+  }
+  $('#infoView').hidden=true;
   const id=decodeURIComponent(location.hash.replace(/^#\/?/,'')),p=PIESNI.find(x=>String(x.id)===id);
   $('#songView').hidden=!p;$('#listView').hidden=!!p;
   if(p){
@@ -281,7 +353,48 @@ function route(){
     asStop();if(S.id!==null){S.id=null;loadAudio(null)}
     document.title='Pieśni Chwały';renderList();
   }
+  setTitle();
 }
+/* ---------- praca offline ---------- */
+const OFF='piesni-chwaly-offline';
+const fmtDate=t=>new Date(t).toLocaleString('pl-PL',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'});
+async function renderOffline(){
+  let st={};try{st=JSON.parse(LS.get('offline','{}'))}catch(e){}
+  const btn=$('#offBtn'),stat=$('#offStatus'),clr=$('#offClear');
+  if(!('caches' in window)){stat.textContent='Ta przeglądarka nie obsługuje trybu offline.';btn.hidden=true;return}
+  if(st.t){
+    let t=`Zapisano offline: ${st.n} plików • ${fmtDate(st.t)}.`;
+    if(st.skip)t+=` Pominięto ${st.skip} (brak pliku na serwerze).`;
+    try{const e=await navigator.storage.estimate();if(e.usage)t+=` Zajęte miejsce: ok. ${(e.usage/1048576).toFixed(1)} MB.`}catch(x){}
+    stat.textContent=t;clr.hidden=false;btn.textContent='⬇ Zapisz ponownie (aktualizacja)';
+  }else{stat.textContent='';clr.hidden=true;btn.textContent='⬇ Zapisz cały śpiewnik offline'}
+}
+async function saveOffline(){
+  const btn=$('#offBtn'),bar=$('#offBar'),fill=$('#offFill'),stat=$('#offStatus');
+  const items=[...['./','index.html','piosenki.js','manifest.json','icon.svg'].map(u=>({u})),
+    ...['https://cdn.tailwindcss.com','https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap'].map(u=>({u,ext:true})),
+    ...PIESNI.flatMap(p=>[p.audio,p.pdf]).filter(u=>u&&u.trim()).map(u=>({u,media:true}))];
+  btn.disabled=true;bar.hidden=false;fill.style.width='0';stat.textContent='Zapisywanie…';
+  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+  const c=await caches.open(OFF);let ok=0,skip=0,done=0;
+  for(const it of items){
+    try{
+      const res=await fetch(it.u,it.ext?{mode:'no-cors'}:{cache:'reload'});
+      if(res.ok||res.type==='opaque'){await c.put(it.u,res);ok++}else skip++;
+    }catch(e){skip++}
+    fill.style.width=Math.round(++done/items.length*100)+'%';
+  }
+  try{await Promise.all(['400 16px Inter','600 16px Inter','400 16px Merriweather','700 16px Merriweather','900 16px Merriweather','italic 400 16px Merriweather'].map(f=>document.fonts.load(f)))}catch(e){}
+  LS.set('offline',JSON.stringify({t:Date.now(),n:ok,skip}));
+  btn.disabled=false;bar.hidden=true;renderOffline();
+}
+$('#offBtn').onclick=saveOffline;
+$('#offClear').onclick=async()=>{await caches.delete(OFF);try{localStorage.removeItem('offline')}catch(e){}renderOffline()};
+$('#cSend').onclick=()=>{
+  const m=$('#cMsg').value.trim(),e=$('#cMail').value.trim();
+  if(!m){$('#cMsg').focus();return}
+  location.href='mailto:doriankucharczyk2@gmail.com?subject='+encodeURIComponent('Pieśni Chwały – wiadomość z aplikacji')+'&body='+encodeURIComponent(m+(e?`\n\n— Mój e-mail: ${e}`:''));
+};
 addEventListener('hashchange',route);
 setBook(S.book);$('#q').value='';route();
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));

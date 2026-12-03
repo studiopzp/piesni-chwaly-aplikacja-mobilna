@@ -1,7 +1,8 @@
 /* Service Worker – "Pieśni Chwały"
    Po dodaniu pieśni / zmianie plików ZWIĘKSZ numer wersji poniżej (v1 -> v2),
    aby telefony pobrały świeże dane. */
-const VERSION = 'piesni-chwaly-v5';
+const VERSION = 'piesni-chwaly-v9';
+const OFFLINE = 'piesni-chwaly-offline'; // zapis „cały śpiewnik offline” z Ustawień (nie jest kasowany przy aktualizacji)
 
 // pliki aplikacji (ścieżki względne – działa pod /piesni-chwaly/)
 const CORE = ['./', 'index.html', 'piosenki.js', 'manifest.json', 'icon.svg'];
@@ -25,7 +26,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k !== VERSION) await caches.delete(k);
+    for (const k of await caches.keys()) if (k !== VERSION && k !== OFFLINE) await caches.delete(k);
     await self.clients.claim();
   })());
 });
@@ -50,14 +51,14 @@ async function networkFirst(r) {
     if (res.ok) c.put(r, res.clone());
     return res;
   } catch (err) {
-    return (await c.match(r, { ignoreSearch: true })) || (await c.match('index.html')) || Response.error();
+    return (await caches.match(r, { ignoreSearch: true })) || (await caches.match('index.html')) || Response.error();
   }
 }
 
 // zasoby zewnętrzne: z pamięci podręcznej, odświeżane w tle
 async function staleWhileRevalidate(r) {
   const c = await caches.open(VERSION);
-  const hit = await c.match(r);
+  const hit = await caches.match(r);
   const net = fetch(r).then(res => {
     if (res.ok || res.type === 'opaque') c.put(r, res.clone());
     return res;
@@ -68,7 +69,7 @@ async function staleWhileRevalidate(r) {
 // MP3 i PDF: zapis przy pierwszym użyciu + obsługa zapytań Range (wymagane przez Safari)
 async function media(e) {
   const r = e.request, c = await caches.open(VERSION), url = r.url;
-  const hit = await c.match(url);
+  const hit = await caches.match(url);
   if (!hit) {
     const full = fetch(url).then(res => { if (res.ok) c.put(url, res.clone()); return res; });
     if (!r.headers.has('range')) return full.catch(() => Response.error());

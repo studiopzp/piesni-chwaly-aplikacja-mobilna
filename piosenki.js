@@ -413,6 +413,32 @@ ty wiarą [D#]idź!
 O, oddaj [B]Panu [F]chwa[B]łę.
 `
   },
+  // Ś.P 13 | muz. G. Nylander
+  {
+    id: 12,
+    numer: 12,
+    tytul: "Jezusowi chcę śpiewać",
+    kategoria: "glowny",
+    werset: "Temu, który nas umiłował i obmył nas z naszych grzechów swoją krwią (...) jemu chwała i moc na wieki wieków. Amen. (Obj 1,5-6)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale, bo On [C]jest siłą mą, życiem [D]mym.
+On ra[G]tował mnie z nę[G7]dzy i śmier[C]ci bez na[G]dziei, gdym szedł [C]świa[D7]tem [G]tym.
+
+Ref. Tyś Swą [Em]krwią mnie wyku[D]pił mój Jezu. Tyś mnie [Em]wyrwał i [D]wiódł z drogi [G]złej.
+Chcę Ci [G]śpiewać, wysła[G7]wiać Cię sta[C]le, [Am]niech Twa [G]cześć płynie wciąż [C]z du[D7]szy [G]mej.
+
+2. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale, On ra[C]dością co dnia syci [D]mnie.
+Ja nie [G]mogę Go za[G7]przeć milcze[C]niem, Jego [G]sławić me ser[C]ce [D7]się [G]rwie.
+
+3. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale, pośród [C]gwaru i trosk szarych [D]dni.
+Choć i [G]boleść lub bój [G7]sercem mio[C]ta, w Jego [G]głębi niech chwa[C]ła [D7]wciąż [G]brzmi.
+
+4. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale, w drodze [C]wzwyż wielbić Go z wszystkich [D]sił.
+Potem [G]stać wiecznie przed [G7]Jego tro[C]nem, gdzie zba[G]wionych Go chór [C]bę[D7]dzie [G]czcił.
+`
+  },
   // Ś.P 25 | sł. M. Brasch
   {
     id: 13,

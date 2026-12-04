@@ -234,7 +234,7 @@ Ref. [C]Jezus [G]trzyma [C]mnie.
     kategoria: "glowny",
     werset: "I otrze wszelką łzę z oczu ich (...).(Obj 21:4)",
     audio: "",
-    pdf: "pdf/7.pdf",
+    pdf: "",
     tekst: `
 1. [G]Jest gdzieś dom za [C]którym tęskni serce [G]me.
 Piękny [G7]kraj, gdzie [D]wiosna wiecznie trwa.
@@ -266,7 +266,7 @@ gdzie ma swój [G]tron.
     kategoria: "glowny",
     werset: "A anioł, którego zobaczyłem (...) podniósł swoją rękę ku niebu i przysiągł na żyjącego na wieki wieków (...) że czasu już nie będzie. (Obj 10,5-6)",
     audio: "",
-    pdf: "pdf/8.pdf",
+    pdf: "",
     tekst: `
 1. [F#m]Przedziwny mi sen raz się [E]przyśnił że [Hm]trąby zagrały na [F#m]Sąd.
 [A]Narody ze wszystkich stron [E]przyszły do [Hm]Sędzi Wielkiego przed [F#m]tron.
@@ -304,7 +304,7 @@ I [A]ci, co z dnia na dzień zwle[E]kali, mó[Hm]wili:
     kategoria: "glowny",
     werset: "I widziałem umarłych, wielkich i małych, stojących przed tronem; i księgi zastały otwarte (Obj 20,12)",
     audio: "",
-    pdf: "pdf/9.pdf",
+    pdf: "",
     tekst: `
 1. [B]Kiedy [F]usłyszysz [F7]śmierci [Gm]głos,
 [B]gdy twój [F]nadejdzie [B]zgon,
@@ -354,7 +354,7 @@ gdy [B]wyrok [F]już wy[B]dany
     kategoria: "glowny",
     werset: "I mówili (...) : Godzien jest ten Baranek zabity wziąć (...) cześć, i chwałę (...) (Obj 5:12)",
     audio: "",
-    pdf: "pdf/10.pdf",
+    pdf: "",
     tekst: `
 1. [G]Barankowi cześć,
 [C]Barankowi [G]cześć,
@@ -391,7 +391,7 @@ Pan zwyciężył już [D7]diabła [G]moc!
     kategoria: "glowny",
     werset: "Oddajcie Panu chwałę należną imieniu jego! (Ps 29,2)",
     audio: "",
-    pdf: "pdf/11.pdf",
+    pdf: "",
     tekst: `
 1. [B]Dajcie [F]Panu [B]chwałę,
 [Gm]dajcie Panu [F]chwałę,
@@ -423,7 +423,7 @@ O, oddaj [B]Panu [F]chwa[B]łę.
     kategoria: "glowny",
     werset: "Temu, który nas umiłował i obmył nas z naszych grzechów swoją krwią (...) jemu chwała i moc na wieki wieków. Amen. (Obj 1,5-6)",
     audio: "",
-    pdf: "pdf/12.pdf",
+    pdf: "",
     tekst: `
 1. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale,
 bo On [C]jest siłą mą,
@@ -461,7 +461,7 @@ gdzie zba[G]wionych Go chór [C]bę[D7]dzie [G]czcił.
     kategoria: "glowny",
     werset: "I wzywaj mnie w dniu utrapienia; wtedy cię wybawię, a ty mnie uwielbisz (Ps 50,15)",
     audio: "",
-    pdf: "pdf/13.pdf",
+    pdf: "",
     tekst: `
 1. Z żą[C]dnością czekałem na [G]Pana w zły [C]los,
 On [F]skłonił się [C]ku mnie,
@@ -502,7 +502,7 @@ a [C]potem Go w górze będę [G]wielbił [C]wciąż.
     kategoria: "glowny",
     werset: "„W tym objawiła się miłość Boga ku nam, że zesłał Syna swego Jednorodzonego na świat, abyśmy życie mieli dzięki Niemu.” (1 J 4, 9)",
     audio: "",
-    pdf: "pdf/14.pdf",
+    pdf: "",
     tekst: `
 1. Wiel[G]bimy Ojca [C]pieniem chwał, Że [D]na świat Syna [G]Swe[D]go [G]dał,
 A [G]On wśród krwawych [D]krzyża mąk Wy[G]chylił kielich [D]z Ojca [G]rąk.
@@ -512,7 +512,7 @@ Ref. O, tylko [G]moc Chrystusa krwi Otwiera [D]nam do raju [G]drzwi; Tak cudny [
 2. Mi[G]łości świętej [C]tryska zdrój; W niej [D]znajdą grzeszni [G]po[D]kój [G]swój;
 Zba[G]wiciel z serc ich [D]spędził strach, Pro[G]wadzi ich w nie[D]bieskich [G]gmach.
 
-3. Z zgrze[G]chowych pęt nas [C]w wolność wwiodł, O[D]sładza nam piel[G]grzym[D]ki [G]trud,
+3. Z [G]grzechowych pęt nas [C]w wolność wwiodł, O[D]sładza nam piel[G]grzym[D]ki [G]trud,
 On [G]też co dnia w pu[D]styni tej Nas [G]manną karmi [D]z łaski [G]Swej.
 `
   },
@@ -524,7 +524,7 @@ On [G]też co dnia w pu[D]styni tej Nas [G]manną karmi [D]z łaski [G]Swej.
     kategoria: "glowny",
     werset: "(Abyście) mogli pojąć (...) jaka jest (...)głębokość (...) i poznać miłość Chrystusa (...) (Ef 3,18-19)",
     audio: "",
-    pdf: "pdf/15.pdf",
+    pdf: "",
     tekst: `
 1. Chcę [G]śpiewać o miłości Jezusa w każdy [C]czas,
 On z grzechów i u[G]padków wy[A7]rywa co dzień [D7]nas.
@@ -555,7 +555,7 @@ W mi[G]łości niezgłę[D]bionej niósł krzyż na barkach [G]Swych I [C]cicho 
     kategoria: "glowny",
     werset: "I mogli poznać miłość Chrystusową, która przewyższa wszelkie poznanie, abyście zostali wypełnieni całkowicie pełnią Bożą (Ef 3:19)",
     audio: "",
-    pdf: "pdf/16.pdf",
+    pdf: "",
     tekst: `
 1. [Em]O, ta [B]mi[Em]łość [B]Twoja, [Em]Panie, [G]Nie[D]po[B]ję[Em]ta [B7]w cudzie [Em]swym,
 Jest jak [B]mor[Em]skie [B]fale [Em]w stanie [G]Roz[D]lać [B]się [Em]tu [B]w sercu [Em]mym.
@@ -581,7 +581,7 @@ Wielkie [B]jest [Em]Twe [B]zmiło[Em]wanie, [G]Tyś [D]przy[B]sta[Em]nią [B]moc
     kategoria: "glowny",
     werset: "A jeśli tego nie usłuchacie, moja dusza będzie płakać w skrytości (...) bo trzoda PANA zostanie pojmana (Jer 13,17)",
     audio: "",
-    pdf: "pdf/17.pdf",
+    pdf: "",
     tekst: `
 1. [Dm]Wysłuchajcie mego głosu,
 czyńcie [F]to, co nakazuję,
@@ -608,7 +608,7 @@ sprawię [C]że znów powró[A7]cicie na ziemie [Dm]swe.
     kategoria: "glowny",
     werset: "I nie zasmucajcie Bożego Ducha Świętego, którym jesteście zapieczętowani na dzień odkupienia (Ef 4,30)",
     audio: "",
-    pdf: "pdf/18.pdf",
+    pdf: "",
     tekst: `
 1. [G]Niebezpieczny to stan,
 gdy o[C]puści cię [G]Pan i gdy Boży nie wzrusza już [D]głos.
@@ -647,7 +647,7 @@ nie [D]warto tak [G]żyć!
     kategoria: "glowny",
     werset: "On sam w swoim ciele poniósł nasze grzechy na drzewo, abyśmy przestali żyć dla grzechów, a żyli dla sprawiedliwości. Jego rany was uzdrowiły (1 P 2,24)",
     audio: "",
-    pdf: "pdf/19 (1).pdf",
+    pdf: "",
     tekst: `
 1. [D#]O [Cm]mów, czy [Cm7]krew swą [G#]wylał [D#]Pan,
 czy [Fm]tak[D#]że [G#]za [B]mnie [Cm]zmarł?
@@ -682,7 +682,7 @@ tu [Fm]nie [D#]po[G#]mo[B]gą [Cm]łzy.
     kategoria: "glowny",
     werset: "On sam w swoim ciele poniósł nasze grzechy na drzewo, abyśmy przestali żyć dla grzechów, a żyli dla sprawiedliwości. Jego rany was uzdrowiły (1 P 2,24)",
     audio: "",
-    pdf: "pdf/19 (2).pdf",
+    pdf: "",
     tekst: `
 1. [D#]O [Cm]mów, czy [Cm7]krew swą [G#]wylał [D#]Pan,
 czy [Fm]tak[D#]że [G#]za [B]mnie [Cm]zmarł?
@@ -715,7 +715,7 @@ czy [Fm]dla [D#]mnie [G#]jest [B]ten [Cm]dar?
     kategoria: "glowny",
     werset: ["Jestem różą Saronu i lilią dolin (PnP 2:1)", "Mój umiłowany jest (...) najznakomitszy spośród dziesięciu tysięcy (PnP 5:10)"],
     audio: "",
-    pdf: "pdf/20.pdf",
+    pdf: "",
     tekst: `
 1. [F]Mym przyjacielem Jezus,
 On [B]wszystkim dla mnie [F]jest,
@@ -760,7 +760,7 @@ Najpiękniejszym [C7]wśród tysięcy w świecie [F]tym.
     kategoria: "glowny",
     werset: "(...) cieszcie się raczej, że wasze imiona są zapisane w niebie (Łk 10:20)",
     audio: "",
-    pdf: "pdf/21.pdf",
+    pdf: "",
     tekst: `
 1. [G#]Ja nie pragnę tu skarbów,
 ani [C#]złota tu [G#]chcę,
@@ -797,7 +797,7 @@ Moje [G#]imię [D#]jest [G#]tam!
     kategoria: "glowny",
     werset: "(...) a krew Jezusa Chrystusa, jego Syna, oczyszcza nas z wszelkiego grzechu (1 J 1,7)",
     audio: "",
-    pdf: "pdf/22.pdf",
+    pdf: "",
     tekst: `
 1. Czy twój [G]grzech jest zmyty czyś ty [C]czysty [G]już?
 Czy cię [G]Jezus już [A7]obmył Swą [D7]krwią?
@@ -833,7 +833,7 @@ Jezus [G/D]Ciebie ob[D7]myje Swą [G]krwią!
     kategoria: "glowny",
     werset: "Pójdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a Ja wam dam ukojenie (Mt 11:28)",
     audio: "",
-    pdf: "pdf/23.pdf",
+    pdf: "",
     tekst: `
 1. [G]Cicho, łagodnie nasz [C]Pan nawo[G]łuje,
 [Em]woła On [A7]ciebie i [D]mnie.
@@ -866,7 +866,7 @@ Zbawi [C]On [G]ciebie [D7]i [G][C]mnie.
     kategoria: "glowny",
     werset: "Wy jesteście światłem świata (Mt 5:14)",
     audio: "",
-    pdf: "pdf/24.pdf",
+    pdf: "",
     tekst: `
 1. Dziś wo[G]łanie słychać znad wzburzonych fal:
 „Światło [D]nieś!”
@@ -910,7 +910,7 @@ Zbawca w niebie nas nagrodzi za nasz trud,
     kategoria: "glowny",
     werset: "A innych w bojaźni ratujcie, wyrywając ich od ognia (Jud 1:23)",
     audio: "",
-    pdf: "pdf/25.pdf",
+    pdf: "",
     tekst: `
 1. [B]Nieś pomoc ginącym,
 [D#]wyrwij z rąk [B]śmierci,
@@ -954,7 +954,7 @@ byś [C7]sprostać mu [F7]mógł.
     kategoria: "glowny",
     werset: "tego, który przychodzi do mnie, nie wyrzucę precz (Ew. Jana 6,37)",
     audio: "",
-    pdf: "pdf/26.pdf",
+    pdf: "",
     tekst: `
 1. [C]Tak, jakim jest nic [G]nie mam, [C]nie,
 Prócz [G]tego, że mnie [F]głos Twój [C]zwie,
@@ -990,7 +990,7 @@ Ba[C]ranku Boży, [G]idę [C]już!
     kategoria: "glowny",
     werset: "Przybliżcie się do Boga, a On przybliży się do was (Jk 4,8)",
     audio: "",
-    pdf: "pdf/27.pdf",
+    pdf: "",
     tekst: `
 1. [C]Bliżej o, [G]bliżej [Am]wznieś [F]mię i [C]tul [F]Do Siebie, [C]Chryste,
 przez [D]radość i [G]ból!
@@ -1007,7 +1007,7 @@ mógł [G]dać.
 [C]Ach, tylko [G]ser[C]ce [F]skażone [G]mam;
 [C]Weź [F]je, mój [C]Królu,
 i [G]oczyść je [C]Sam,
-[F]Weź je, mój [C]Kro[D7]lu,
+[F]Weź je, mój [C]Kró[D7]lu,
 i [G7]oczyść je [C]Sam!
 
 3. [C]Bliżej, o, [G]bliżej!
@@ -1035,7 +1035,7 @@ praw[G7]dziwie mógł [C]żyć!
     kategoria: "glowny",
     werset: "W Nim mamy odkupienie przez Jego krew, odpuszczenie grzechów (Ef 1,7)",
     audio: "",
-    pdf: "pdf/28.pdf",
+    pdf: "",
     tekst: `
 1. [G]Pragniesz-li przekleństw swych [C]grzechów się [G]zbyć,
 Jest [D]moc w świętej krwi,
@@ -1076,7 +1076,7 @@ Co[D]dziennie masz siłę w tej [G]krwi.
     kategoria: "glowny",
     werset: "PAN jest moim działem – mówi moja dusza – dlatego mam w nim nadzieję (Tr 2,34)",
     audio: "",
-    pdf: "pdf/29.pdf",
+    pdf: "",
     tekst: `
 1. Gdy [C]pokój niebieski Bóg [G]w duszę mi [C]tchnie,
 Choć [Am]burzy za[D]graża mi [G]szał,
@@ -1109,7 +1109,7 @@ W Nim po[C]koju wiecz[F][G]nego [C]mam dział.
     kategoria: "glowny",
     werset: "Nawet kiedy będę szedł doliną cienia śmierci, nie będę bał się złego, bo Ty jesteś ze mną (Ps 23,4)",
     audio: "",
-    pdf: "pdf/30.pdf",
+    pdf: "",
     tekst: `
 1. [C]Ku Tobie, [F]Boże mój,
 [C]Ku Tobie [G]wzwyż!
@@ -1145,7 +1145,7 @@ Zwy[F]cięstwa [C]nucę psalm I niosę [F]pęki [G]palm
     kategoria: "glowny",
     werset: "(...) wszystko uznaję za szkodę wobec doniosłości, jaką ma poznanie Jezusa Chrystusa (Flp 3,8)",
     audio: "",
-    pdf: "pdf/31.pdf",
+    pdf: "",
     tekst: `
 1. [D]Królu mój, Królu [Em]chwały,
 [A]Tyś mój cel, me pra[D]gnienie;
@@ -1179,7 +1179,7 @@ ni [Em]bólu, [A]Chcę je pełnić bez [D]zmazy!
     kategoria: "glowny",
     werset: "Nie moja wola, lecz Twoja niech się stanie (Łk 22,42)",
     audio: "",
-    pdf: "pdf/32.pdf",
+    pdf: "",
     tekst: `
 1. [D]Bądź wola [G]Two[D]ja,
 o Panie [A]mój, Skrusz i przekształtuj w obraz mnie [D]Swój!
@@ -1215,7 +1215,7 @@ By życia [D]Twego [A]trysł ze mnie [D]zdrój!
     kategoria: "glowny",
     werset: "I wojska w niebie podążały za Nim na białych koniach, obleczone w cienki len, biały i czysty (Obj 19:14)",
     audio: "",
-    pdf: "pdf/33.pdf",
+    pdf: "",
     tekst: `
 1. [D#]O, jakże [Cm]są szczęśliwi ci,
 co [G#]zwyciężyli [D#]świat [B][Cm]W pokorze wiedli [G#]dobry [D#]bój i [G#]wieniec [D#]im o[G#]biecał [D#]Pan.
@@ -1242,7 +1242,7 @@ Zwy[Fm]cięstwa [B]śpiewać [D#]pieśń.
     kategoria: "glowny",
     werset: "",
     audio: "",
-    pdf: "pdf/34.pdf",
+    pdf: "",
     tekst: `
 1. [C]Kiedy wieczny dzień zaświta,
 a czas już [F]zakończy [C]się,
@@ -1283,7 +1283,7 @@ będę [C]tam.
     kategoria: "glowny",
     werset: "Mój Panie, jeśli znalazłem teraz łaskę w Twoich oczach, nie omijaj, proszę swego sługi (Rdz 18:3)",
     audio: "",
-    pdf: "pdf/35.pdf",
+    pdf: "",
     tekst: `
 1. [D]Nie omijaj [G]mnie o [D]Zbawco [A]z serca proszę [D]Cię.
 [D]Kiedy innych [G]zwiesz do [D]Siebie,
@@ -1317,7 +1317,7 @@ Ref. Zbawco, [G]Zbawco [D]z serca proszę [A]Cię,
     kategoria: "glowny",
     werset: "Prosimy was też, bracia, (...) pocieszajcie bojaźliwych, podtrzymujcie słabych (1 Tes 5:14)",
     audio: "",
-    pdf: "pdf/36.pdf",
+    pdf: "",
     tekst: `
 1. [Dm]W siną dal, w siną dal,
 w siną dal poleciały żu[A]rawie,
@@ -1368,7 +1368,7 @@ do Je[Dm]zusa wy ich w swych mo[A]dlitwach codziennie za[Dm]noście
     kategoria: "glowny",
     werset: "Nie troszczcie się o nic, ale we wszystkim w modlitwie i błaganiach (...) powierzcie prośby wasze Bogu (Flp 4:6)",
     audio: "",
-    pdf: "pdf/37.pdf",
+    pdf: "",
     tekst: `
 1. [C]Przyjacielem naszym [F]Jezus [C]Jak wspaniałym,
 wiernym [G]On!
@@ -1404,7 +1404,7 @@ troski [F]dręczą [C]Dniem i nocą w każdy [G]czas,
     kategoria: "glowny",
     werset: "Chwalcie go, wszyscy jego aniołowie; chwalcie go, wszystkie jego zastępy (Ps 148, 2)",
     audio: "",
-    pdf: "pdf/38.pdf",
+    pdf: "",
     tekst: `
 1. [Dm]Chóry anielskie w niebie śpie[A7]wają,
 Bogu od[Gm]da[A7]ją chwałę i [Dm]cześć,
@@ -1451,7 +1451,7 @@ chwała i cześć!
     kategoria: "glowny",
     werset: "Podobnie i Duch (...) wstawia się za nami w niewysłowionych westchnieniach (Rz 8:26)",
     audio: "",
-    pdf: "pdf/39.pdf",
+    pdf: "",
     tekst: `
 1. [F#]Gdy ma dusza uciś[D#m]niona,
 a me [H]oczy lśnią od [C#]łez,
@@ -1476,17 +1476,137 @@ bez słów [H]za mną wstawiał [C#]się.
 `
   },
 
-  // ---- Róża Sarońska: wzór wpisu (odkomentuj i uzupełnij) ----
-  // {
-  //   id: "roza-1",
-  //   numer: 1,
-  //   tytul: "Tytuł pieśni",
-  //   kategoria: "mlodziez",
-  //   werset: "",
-  //   audio: "",
-  //   pdf: "",
-  //   tekst: `
-  // 1. [C]Pierwsza [G]linia
-  // `
-  // },
+  // Ś.P. 737
+  {
+    id: "roza-1",
+    numer: 1,
+    tytul: "Kwiat przepiękny",
+    kategoria: "mlodziez",
+    werset: "Ja jestem różą Szaronu, lilią dolin (PnP 2:1)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Kwiat prze[G]piękny znalazłem w mło[D7]dości, Gdy zabłysnął radosny ów [G]dzień, I poznałem wspaniałej pięk[C]ności Różę [G]Sarońską, [Am]znikł [D7]smutku [G]cień!
+
+Ref. Róża [G]Sarońska jest skarbem [D7]moim, Róża Sarońska jest skarbem [G]mym, Więc gorąco uwielbiać, po[C]dziwiać Różę [G]Sarońską [Am]chcę [D7]w życiu [G]swym.
+
+2. Paweł [G]też jej docenić nie [D7]umiał, Prześladował ją na drodze [G]swej, Lecz niebawem swe życie od[C]mienił, Całko[G]wicie po[Am]świę[D7]cił się [G]jej.
+
+3. Różą [G]tą jest Pan Jezus Zba[D7]wiciel, I dla Niego poświęcam się [G]sam, On pokojem, nadzieją, ra[C]dością, Tak, w Chry[G]stusie mym [Am]wszyst[D7]ko już [G]mam!
+`
+  },
+  // Ś.P. 410 | mel. hebrajska
+  {
+    id: "roza-2",
+    numer: 2,
+    tytul: "Pasterzem mym Pan",
+    kategoria: "mlodziez",
+    werset: "Pan jest moim Pasterzem (Ps 23,1)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Pa[Dm]sterzem mym Pan! O, [C]słodki to [F]ton, Bo bardziej mnie [F7][B]nikt Nie [F]ko[C7]cha, jak [F]On. O[Dm]wieczkom, co [A7]w Jego Od[Dm]dały się [A]dłoń, Po[Dm]karmu słod[Gm]kiego Kwie[Dm]ci[A7]stą da [Dm]błoń.
+
+2. On [Dm]będzie mię pasł Wśród [C]żyznych Swych [F]pól I mocą Swych [F7][B]słów U[F]ko[C7]i mój [F]ból! On [Dm]zdjął ze mnie [A7]grzechy I [Dm]wskazał mi [A]zdrój O[Dm]żywczy po[Gm]ciechy, Bo [Dm]Pa[A7]sterz to [Dm]mój!
+
+3. Pil[Dm]nuje mnie wciąż I [C]wszystkich Swych [F]rzesz, Nie może już [F7][B]tknąć Dra[F]pie[C7]żny mnie [F]zwierz. Swą [Dm]laską o[A7]brończą Wy[Dm]płoszy go [A]w las, Cier[Dm]pienie się [Gm]skończy On [Dm]bę[A7]dzie mię [Dm]pasł.
+`
+  },
+  // P.K.S 4
+  {
+    id: "roza-3",
+    numer: 3,
+    tytul: "Panu cześć",
+    kategoria: "mlodziez",
+    werset: "Będę cię chwalił, Panie, mój Boże, z całego serca i będę wielbił twoje imię na wieki (Ps 86:12)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Panu [G]cześć, Panu cześć, Panu [Am]cześć, Panu cześć [G]Al[D7]lelu[G]ja! [G]Al[D7]lelu[G]ja! Pieśń chwały [D7]ciągle śpiewajmy, z serc naszych [G]hołd mu oddajmy i Alle[D7]luja wołajmy, Panu bądź [G]cześć!!
+`
+  },
+  // muz. i sł. A.W.Dicus (Our God He is alive)
+  {
+    id: "roza-4",
+    numer: 4,
+    tytul: "Tam na niebiosach",
+    kategoria: "mlodziez",
+    werset: "Pan (...) jest prawdziwym Bogiem, jest Bogiem żywym i Królem wiecznym (Jer 10,10)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C]Tam na niebiosach mieszka [G]Bóg, przed ludzkim wzrokiem skryty [C]jest. Uczynił światy mocą [F]Swą On Słowo [C]rzekł i [G]stało [C]się.
+
+Ref. Jest żywy [F]Bóg On działa [C]wciąż On daje [G]życie wszystkim [C]nam. Stworzył człowieka z prochu [F]ziem. Jest żywy [C]Bóg, „Jam [G]jest” się [C]zwie!
+
+2. [C]Minęło wiele, wiele [G]lat, gdy do proroków mówił [C]Bóg. On mówi dziś przez Słowo [F]Swe, byś również [C]ty go [G]poznać [C]mógł.
+
+3. [C]Ten Bóg swojego Syna [G]dał za ciebie i za mnie na [C]krzyż. Odkupić winy nasze [F]chciał, byśmy z Nim [C]mogli [G]wiecznie [C]żyć.
+`
+  },
+  // Ś.P. 776 | muz. E. S. Lorenz | sł. I. E. Rankin
+  {
+    id: "roza-5",
+    numer: 5,
+    tytul: "Kiedy chmury ciemne",
+    kategoria: "mlodziez",
+    werset: "Przerzuć swój ciężar na PANA, a on cię podtrzyma; nie dopuści nigdy, by miał się zachwiać sprawiedliwy (Ps 55:22)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C]Kiedy chmury [F]ciemne cię [C]zatrwożą, [G]Powiedz to Zbawcy, [C]powiedz to Zbawcy, [C]Gdy zasłonią [F]tobie miłość Bożą, [G]Wszystko to Zbawcy wnet [C]mów!
+
+Ref. [G]Powiedz to Zbawcy, [C]powiedz [F]to [C]Zbawcy! On Przyjacielem jest [G]twym, [C]Kiedy serce [F]nagle coś za[C]trwoży, [G]wszystko to Zbawcy wnet [C]mów!
+
+2. [C]Gdy twym sercem [F]pragnie wróg [C]zawładnąć, [G]Powiedz to Zbawcy, [C]powiedz to Zbawcy, [C]Kiedy siły [F]twoje zaczną słabnąć, [G]Wszystko to Zbawcy wnet [C]mów!
+
+3. [C]Gdy w twym sercu [F]czasem smu[C]tek gości, [G]Powiedz to Zbawcy, [C]powiedz to Zbawcy, [C]Lub gdy znowu [F]pełne jest radości, [G]Wszystko to Zbawcy wnet [C]mów.
+`
+  },
+  // P.K.S 99, ZPCh 1985 | muz. R. Mcoy McIntosh | sł. M.B.C Slade
+  {
+    id: "roza-6",
+    numer: 6,
+    tytul: "Chłopiec cygański",
+    kategoria: "mlodziez",
+    werset: "Idź do swojego domu, do swoich, i oznajmij im, jak wiele Pan dla ciebie uczynił (Mk 5:19)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [G]Chłopiec cygański u[C]mierał już [G]gasł, blask słońca padał na [D]namiot i las. [G]I o Jezusie gdym [C]mówił we wsi, [G]rzekł: „Nigdy nikt o tym [D7]nie mówił [G]mi!”
+
+Ref. [D7]Mów o tym wciąż, [G]mów o tym wciąż! [Em]Wieść o Jezusie pow[A7]tarzaj i [D7]służ! [G]Aby się nikt nie wy[C]mawiał już [G]tu, że nigdy nikt o tym [D7]nie mówił [G]mu!
+
+2. [G]Że mnie tak kocha bied[C]nego to [G]cud, Słowem Swym zbawić chce [D]także mój lud. [G]Że zginąć nie muszę, że [C]niebo mi lśni [G]O, nigdy nikt o tym [D7]nie mówił [G]mi!
+
+3. [G]Słowa ostatnie do[C]chodzą mnie [G]z warg. Chłopca, co schodził ze [D]świata bez skarg: „[G]Panu się składam i [C]spocząć w Nim śmiem. [G]Bóg mnie ukochał grze[D7]sznego to [G]wiem!”
+
+4. [G]Chłopiec z uśmiechem te [C]słowa mi [G]śle: „Jakże się cieszę, że [D]bierze już mnie! [G]Wierzę, więc dalej roz[C]głaszaj tę wieść, [G]nie przestawając jej [D7]ludziom wciąż [G]nieść!”
+`
+  },
+  // ZPCh 1927
+  {
+    id: "roza-7",
+    numer: 7,
+    tytul: "Nad potężnym Rzymem",
+    kategoria: "mlodziez",
+    werset: "Nic się nie bój tego, co masz cierpieć (...) bądź wierny aż do śmierci, a dam ci koronę życia (Obj 2,10)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C#m]Nad potężnym Rzymem [G#]pada ciemność [C#m]w dal. Ptaszek śpiewa cicho [H]wśród więziennych [E]sal. [A]W ucierpieniu ciała, [E]ktoś do Boga woła: [F#m]„Wytrwać mi do [G#]końca [C#m]daj!”
+
+2. [C#m]Padam na kolana, [G#]gdzie więzienny [C#m]znój. Z serca Ciebie wzywam [H]Zbawicielu [E]mój. [A]Przyjmij duszę moją, [E]weź w Królestwo swoje, [F#m]Przecież jam na [G#]wieki [C#m]Twój!
+
+3. [C#m]Dwóch złych ludzi przyszło [G#]dnia Pańskiego [C#m]raz. Wiedli mnie młodego [H]przed sędziego [E]twarz. [A]Kajdanami skuli, bluźniąc wyśmiewali, [F#m]bo mym Zbawi[G#]cielem [C#m]Pan.
+
+4. [C#m]Przed sędziami świata [G#]postawiono [C#m]mnie. Oni zawołali: [H]„Wyrzecz Pana [E]się! [A]Jeśli nie porzucisz [E]wiary w Swego Boga, [F#m]między lwy rzu[G#]cimy [C#m]cię!”
+
+5. [C#m]O, nie straszna dla mnie [G#]wasza groźba [C#m]nie! Wiary w mego Boga [H]nie wyrzeknę [E]się! [A]Między lwy popadnę, [E]życie swe zakończę, [F#m]Bóg do raju [G#]przyjmie [C#m]mnie!
+
+6. [C#m]O, jak wielu ludzi [G#]mi mówiło [C#m]tam, że ja młody jeszcze [H]żyć na ziemi [E]mam. [A]Lwy się nasrożyły, paszcze otworzyły, [F#m]śmierć niestraszna [G#]moim [C#m]Pan!
+
+7. [C#m]Mego ojca, matkę [G#]krzyżowaliście, w taki sposób życie [H]zakończyli [E]swe [A]i ja nie ulegnę, [E]między lwami zginę, [F#m]Bóg do raju [G#]przyjmie [C#m]mnie!
+`
+  },
 ];

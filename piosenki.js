@@ -234,7 +234,7 @@ Ref. [C]Jezus [G]trzyma [C]mnie.
     kategoria: "glowny",
     werset: "I otrze wszelką łzę z oczu ich (...).(Obj 21:4)",
     audio: "",
-    pdf: "",
+    pdf: "pdf/7.pdf",
     tekst: `
 1. [G]Jest gdzieś dom za [C]którym tęskni serce [G]me.
 Piękny [G7]kraj, gdzie [D]wiosna wiecznie trwa.
@@ -266,7 +266,7 @@ gdzie ma swój [G]tron.
     kategoria: "glowny",
     werset: "A anioł, którego zobaczyłem (...) podniósł swoją rękę ku niebu i przysiągł na żyjącego na wieki wieków (...) że czasu już nie będzie. (Obj 10,5-6)",
     audio: "",
-    pdf: "",
+    pdf: "pdf/8.pdf",
     tekst: `
 1. [F#m]Przedziwny mi sen raz się [E]przyśnił że [Hm]trąby zagrały na [F#m]Sąd.
 [A]Narody ze wszystkich stron [E]przyszły do [Hm]Sędzi Wielkiego przed [F#m]tron.

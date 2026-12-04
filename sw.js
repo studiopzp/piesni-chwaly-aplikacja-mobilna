@@ -1,7 +1,7 @@
 /* Service Worker – "Pieśni Chwały"
    Po dodaniu pieśni / zmianie plików ZWIĘKSZ numer wersji poniżej (v1 -> v2),
    aby telefony pobrały świeże dane. */
-const VERSION = 'piesni-chwaly-v10';
+const VERSION = 'piesni-chwaly-v11';
 const OFFLINE = 'piesni-chwaly-offline'; // zapis „cały śpiewnik offline” z Ustawień (nie jest kasowany przy aktualizacji)
 
 // pliki aplikacji (ścieżki względne – działa pod /piesni-chwaly/)

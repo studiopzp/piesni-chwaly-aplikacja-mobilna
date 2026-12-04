@@ -4,10 +4,12 @@
   Pola:
     id        – unikalny identyfikator: liczba (1) lub tekst bez spacji (np. "moja-piesn")
     numer     – liczba całkowita (lista sortuje się rosnąco po tym polu)
+    numerLabel – (opcjonalnie) numer wyświetlany zamiast liczby, np. "19 (2)" dla drugiej wersji pieśni
     tytul     – tytuł pieśni
     kategoria – "glowny" (Pieśni Chwały) albo "mlodziez" (Róża Sarońska)
     werset    – (opcjonalnie) werset z Biblii wyświetlany nad tekstem, w formacie:
                 "Treść wersetu (Odnośnik)", np. "… nie może (2 Tm 2,13)". Bez wersetu wpisz "".
+                Kilka wersetów: tablica ["Werset 1 (Odn.)", "Werset 2 (Odn.)"].
                 Cudzysłowy ustawia aplikacja – nie wpisuj ich w treści.
     audio     – ścieżka do MP3 (np. "audio/1.mp3"). PUSTE ("") = odtwarzacz się nie wyświetla.
     pdf       – ścieżka do PDF z nutami (np. "pdf/1.pdf") lub "" gdy brak
@@ -423,20 +425,32 @@ O, oddaj [B]Panu [F]chwa[B]łę.
     audio: "",
     pdf: "",
     tekst: `
-1. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale, bo On [C]jest siłą mą, życiem [D]mym.
-On ra[G]tował mnie z nę[G7]dzy i śmier[C]ci bez na[G]dziei, gdym szedł [C]świa[D7]tem [G]tym.
+1. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale,
+bo On [C]jest siłą mą,
+życiem [D]mym.
+On ra[G]tował mnie z nę[G7]dzy i śmier[C]ci bez na[G]dziei,
+gdym szedł [C]świa[D7]tem [G]tym.
 
-Ref. Tyś Swą [Em]krwią mnie wyku[D]pił mój Jezu. Tyś mnie [Em]wyrwał i [D]wiódł z drogi [G]złej.
-Chcę Ci [G]śpiewać, wysła[G7]wiać Cię sta[C]le, [Am]niech Twa [G]cześć płynie wciąż [C]z du[D7]szy [G]mej.
+Ref. Tyś Swą [Em]krwią mnie wyku[D]pił mój Jezu.
+Tyś mnie [Em]wyrwał i [D]wiódł z drogi [G]złej.
+Chcę Ci [G]śpiewać,
+wysła[G7]wiać Cię sta[C]le,
+[Am]niech Twa [G]cześć płynie wciąż [C]z du[D7]szy [G]mej.
 
-2. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale, On ra[C]dością co dnia syci [D]mnie.
-Ja nie [G]mogę Go za[G7]przeć milcze[C]niem, Jego [G]sławić me ser[C]ce [D7]się [G]rwie.
+2. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale,
+On ra[C]dością co dnia syci [D]mnie.
+Ja nie [G]mogę Go za[G7]przeć milcze[C]niem,
+Jego [G]sławić me ser[C]ce [D7]się [G]rwie.
 
-3. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale, pośród [C]gwaru i trosk szarych [D]dni.
-Choć i [G]boleść lub bój [G7]sercem mio[C]ta, w Jego [G]głębi niech chwa[C]ła [D7]wciąż [G]brzmi.
+3. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale,
+pośród [C]gwaru i trosk szarych [D]dni.
+Choć i [G]boleść lub bój [G7]sercem mio[C]ta,
+w Jego [G]głębi niech chwa[C]ła [D7]wciąż [G]brzmi.
 
-4. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale, w drodze [C]wzwyż wielbić Go z wszystkich [D]sił.
-Potem [G]stać wiecznie przed [G7]Jego tro[C]nem, gdzie zba[G]wionych Go chór [C]bę[D7]dzie [G]czcił.
+4. Jezu[G]sowi [C]chcę śpie[G]wać ku chwale,
+w drodze [C]wzwyż wielbić Go z wszystkich [D]sił.
+Potem [G]stać wiecznie przed [G7]Jego tro[C]nem,
+gdzie zba[G]wionych Go chór [C]bę[D7]dzie [G]czcił.
 `
   },
   // Ś.P 25 | sł. M. Brasch
@@ -628,6 +642,7 @@ nie [D]warto tak [G]żyć!
   {
     id: 19,
     numer: 19,
+    numerLabel: "19 (1)",
     tytul: "O mów, czy krew Swą",
     kategoria: "glowny",
     werset: "On sam w swoim ciele poniósł nasze grzechy na drzewo, abyśmy przestali żyć dla grzechów, a żyli dla sprawiedliwości. Jego rany was uzdrowiły (1 P 2,24)",
@@ -656,6 +671,808 @@ za[Fm]kry[D#]ło [G#]gru[B]bą [Cm]ćmą,
 5. [D#]Nie [Cm]wyrwę [Cm7]się z mych [G#]grzechów [D#]sam,
 tu [Fm]nie [D#]po[G#]mo[B]gą [Cm]łzy.
 [Cm]Moc [G#]grzechu [D#]we mnie [Fm]zniszcz i [B]złam [G#]i [D#]przyjm [Fm]me [G#]serce [Cm]Ty!
+`
+  },
+  // Ś.P 192 | muz. Tradycyjna melodia irlandzka | sł. I. Watts (Alas, and did my Saviour bleed)
+  {
+    id: "19-2",
+    numer: 19,
+    numerLabel: "19 (2)",
+    tytul: "O mów, czy krew Swą",
+    kategoria: "glowny",
+    werset: "On sam w swoim ciele poniósł nasze grzechy na drzewo, abyśmy przestali żyć dla grzechów, a żyli dla sprawiedliwości. Jego rany was uzdrowiły (1 P 2,24)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [D#]O [Cm]mów, czy [Cm7]krew swą [G#]wylał [D#]Pan,
+czy [Fm]tak[D#]że [G#]za [B]mnie [Cm]zmarł?
+[Cm]Że [G#]skłonił [D#]głowę [Fm]pełną [B]ran,
+[G#]czy [D#]dla [Fm]mnie [G#]jest ten [Cm]dar?
+[B]Czy [D#]zaniósł On [G#]na krzy[B]ża [D#]pień owo[D#]ce [Cm]mo[D#]ich [G#]win?
+[D#]Czy [Cm]kochał [Cm]do o[G#]statnich [D#]tchnień nędz[Fm]ni[D#]ka [G#]Bo[B]ży [Cm]Syn?
+
+2. [D#]Za[Cm]kryło [Cm7]słońce [G#]blasku [D#]wdzięk,
+za[Fm]kry[D#]ło [G#]gru[B]bą [Cm]ćmą,
+[Cm]gdy [G#]Pan o[D#]statni [Fm]wydał [B]jęk,
+[G#]od[D#]da[Fm]jąc [G#]duszę [Cm]Swą.
+[B]Ze [D#]wstydu twarz [G#]mą mu[B]szę [D#]skryć i w pro[D#]chu [Cm]ko[D#]rzyć [G#]się,
+[D#]I [Cm]łzami [Cm]Jego [G#]nogi [D#]zmyć z wdzię[Fm]czno[D#]ścią [G#]w ser[B]cu [Cm]mym.
+
+3. [D#]Nie [Cm]wyrwę [Cm7]się z mych [G#]grzechów [D#]sam,
+tu [Fm]nie [D#]po[G#]mo[B]gą [Cm]łzy.
+[Cm]Moc [G#]grzechu [D#]we mnie [Fm]zniszcz i [B]złam [G#]i [D#]przyjm [Fm]me [G#]serce [Cm]Ty!
+[B]O [D#]mów, czy krew [G#]Swą wy[B]lał [D#]Pan,
+czy tak[D#]że [Cm]za [D#]mnie [G#]zmarł?
+[D#]Że [Cm]skłonił [Cm]głowę [G#]pełną [D#]ran,
+czy [Fm]dla [D#]mnie [G#]jest [B]ten [Cm]dar?
+`
+  },
+  // muz. W. S. Hays | sł. C.W. Fry (Lily of the Valley)
+  {
+    id: 20,
+    numer: 20,
+    tytul: "Mym przyjacielem",
+    kategoria: "glowny",
+    werset: ["Jestem różą Saronu i lilią dolin (PnP 2:1)", "Mój umiłowany jest (...) najznakomitszy spośród dziesięciu tysięcy (PnP 5:10)"],
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [F]Mym przyjacielem Jezus,
+On [B]wszystkim dla mnie [F]jest,
+najpiękniejszym wśród tysięcy w świecie [C7]tym.
+On [F]jest mą lilią dolin i [B]widzę tylko [F]w Nim oczyszczenia [C7]z win i wszelkiej siły [F]zdrój.
+Gdym [B]smutny mam pociechę,
+o[F]parcie w doli złej.
+Na [C#m]Niego mogę złożyć ciężar [C7]swój.
+On [F]jest mą lilią dolin,
+mym [B]światłem w ciemną [F]noc.
+Najpiękniejszym [C7]wśród tysięcy w świecie [F]tym.
+
+2. [F]Ilekroć tutaj cierpię,
+On [B]zawsze przy mnie [F]jest,
+pośród pokus on warownym grodem [C7]mi.
+Jam [F]wszystko Dlań porzucił,
+a [B]wszelkie bożki [F]me z mego serca [C7]wyrwał,
+Ducha Swego [F]wlał.
+I [B]choćby wróg mnie kusił,
+po[F]rzuciłby mnie świat,
+w moim [C#m]Zbawcy wiary mej osiągnę [C7]cel.
+On [F]jest mą lilią dolin,
+mym [B]światłem w ciemną [F]noc.
+Najpiękniejszym [C7]wśród tysięcy w świecie [F]tym.
+
+3. [F]On nigdy nie porzuci, nie,
+[B]nie opuści [F]mnie póki pełnię Jego wolę w życiu [C7]tym.
+Nie [F]lękam się niczego,
+mur [B]ognia wokół [F]mnie,
+Swoją manną [C7]z nieba nasyci mój [F]głód.
+Aż [B]weźmie mnie do siebie i [F]wiecznie będę z nim i [C#m]ujrzę te oblicze pełne [C7]łask.
+On [F]jest mą lilią dolin,
+mym [B]światłem w ciemną [F]noc.
+Najpiękniejszym [C7]wśród tysięcy w świecie [F]tym.
+`
+  },
+  // Ch. P. K 92 | muz. F.M. Davis | sł. M.A. Kidder (Lord i care not for riches)
+  {
+    id: 21,
+    numer: 21,
+    tytul: "Ja nie pragnę",
+    kategoria: "glowny",
+    werset: "(...) cieszcie się raczej, że wasze imiona są zapisane w niebie (Łk 10:20)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [G#]Ja nie pragnę tu skarbów,
+ani [C#]złota tu [G#]chcę,
+tylko pragnąłbym wiedzieć czy Pan kocha i [D#]mnie?
+Moja [G#]dusza jest smutna,
+w niepe[C#]wności aż [G#]drżę:
+Czy w tej Księdze Ży[C#]wota znajdę [G#]imię [D#]też [G#]swe?
+
+Ref. Tego tylko ja chcę i o jednym wciąż [D#]śnię,
+aby [G#]w Księdze Ży[C#]wota znaleźć [G#]imię [D#]też [G#]swe.
+
+2. [G#]Moich grzechów jest wiele,
+tak czer[C#]wonych jak [G#]krew,
+ale Jezus powiedział:
+„Będą bielsze nad [D#]śnieg!”
+Swoją [G#]krwią On mnie omył,
+przeto [C#]spytać też [G#]śmiem:
+Czy w tej Księdze Ży[C#]wota znajdę [G#]imię [D#]też [G#]swe?
+
+3. [G#]Wiem, że Jezus wybawił,
+na się [C#]winy wziął [G#]me,
+przeto będę mu wierny,
+zawsze kochać go [D#]chcę!
+Wiem, że [G#]Zbawca już czeka u nie[C#]bieskich Swych [G#]bram,
+całym sercem w to [C#]wierzę:
+Moje [G#]imię [D#]jest [G#]tam!
+`
+  },
+  // Ch. P. K 77 | muz. E.A Hoffman | sł. E.A. Hoffman (Are you washed in the blood)
+  {
+    id: 22,
+    numer: 22,
+    tytul: "Czy Twój grzech",
+    kategoria: "glowny",
+    werset: "(...) a krew Jezusa Chrystusa, jego Syna, oczyszcza nas z wszelkiego grzechu (1 J 1,7)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Czy twój [G]grzech jest zmyty czyś ty [C]czysty [G]już?
+Czy cię [G]Jezus już [A7]obmył Swą [D7]krwią?
+Czy masz [G]w sercu [G7]pokój czy się [C]lękasz burz?
+Czy cię [G/D]Jezus już [D7]obmył Swą [G]krwią?
+
+Ref. Czyś ty [G]już świętą [C]krwią z wszystkich [G]grzechów ob[A7]myty i [D7]win?
+Czy Twa [G]szata czysta,
+biała [C]jako śnieg?
+Czy ją [G]obmył Swą [D7]krwią Boży [G]Syn?
+
+2. Czy ty [G]chodzisz z Panem tutaj [C]w każdy [G]dzień?
+Czy cię [G]Jezus już [A7]obmył Swą [D7]krwią?
+I do [G]życia [G7]siły czerpiesz [C]tylko Zeń?
+Czy cię [G/D]Jezus już [D7]obmył Swą [G]krwią?
+
+3. A gdy [G]Pan nasz przyjdzie czy po[C]witasz [G]Go?
+Czy cię [G]Jezus już [A7]obmył Swą [D7]krwią?
+Czyś Go [G]przyjąć [G7]gotów i z Nim [C]w chwałę wnijść?
+Czy cię [G/D]Jezus już [D7]obmył Swą [G]krwią?
+
+4. A więc [G]porzuć grzech swój porzuć [C]ziemskie [G]zło,
+Jezus [G]Ciebie ob[A7]myje Swą [D7]krwią!
+On Ci [G]pomóc [G7]pragnie nie od[C]rzucaj Go,
+Jezus [G/D]Ciebie ob[D7]myje Swą [G]krwią!
+`
+  },
+  // Ch.P.K. 64 | muz. W.L.Thompson | sł. W.L.Thompson (Softly and tenderly)
+  {
+    id: 23,
+    numer: 23,
+    tytul: "Cicho, łagodnie",
+    kategoria: "glowny",
+    werset: "Pójdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a Ja wam dam ukojenie (Mt 11:28)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [G]Cicho, łagodnie nasz [C]Pan nawo[G]łuje,
+[Em]woła On [A7]ciebie i [D]mnie.
+[D7][G]Spójrz, tam na progu jak [C]On ocze[G]kuje,
+czeka [C]On [G]ciebie [D7]i [G][C]mnie.
+
+Ref. [G]O, [D]pójdź, [D7]O, [G]pójdź [D][G][D]śpiesznie do [E7]domu [A7]ty [D]pójdź!
+[D7][G]Cicho, poważnie nasz [C]Pan nawo[G]łuje,
+[Em]biedny [C]grzesz[G]niku [D7]o, [G][C]pójdź!
+[G]
+
+2. [G]Czemu chcesz zwlekać,
+gdy [C]Jezus tak [G]prosi?
+[Em]Prosi On [A7]ciebie i [D]mnie.
+[D7][G]Czas tak ucieka,
+śmierć [C]plon swój wciąż [G]kosi,
+skosi [C]też [G]ciebie [D7]i [G][C]mnie.
+
+3. [G]Łaskę i miłość nam [C]Bóg obie[G]cuje,
+[Em]łaskę dla [A7]ciebie i [D]mnie.
+[D7][G]Grzechy i winy też [C]wszystkie da[G]ruje,
+Zbawi [C]On [G]ciebie [D7]i [G][C]mnie.
+`
+  },
+  // muz. C.H, Gabriel | sł. C.H. Gabriel (Send the light)
+  {
+    id: 24,
+    numer: 24,
+    tytul: "Dziś wołanie słychać",
+    kategoria: "glowny",
+    werset: "Wy jesteście światłem świata (Mt 5:14)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Dziś wo[G]łanie słychać znad wzburzonych fal:
+„Światło [D]nieś!”
+„Światło [G]nieś!”
+Wciąż są dusze chore chce je zbawić Pan,
+Światło [D]nieś!
+Światło [G]nieś!
+
+Ref. Światło [G]nieś!
+Nieś Ewangelii blask,
+niech roz[D]proszy ciemne [G]mgły!
+Światło nieś, niech święte życie lśni,
+bądźmy [D]światłem w świecie [G]złym!
+
+2. Słychać [G]jeszcze dzisiaj macedoński zew:
+„Światło [D]nieś!”,
+„Światło [G]nieś!”.
+Wszystko oddaj Zbawcy wszak On przelał krew.
+Światło [D]nieś!
+Światło [G]nieś!
+
+3. Niechże [G]pierzchnie pycha z serca wszelkie zło,
+Światło [D]nieś, Światło [G]nieś!
+Żeby Pan nas mógł obdarzyć łaską Swą,
+Światło [D]nieś!
+Światło [G]nieś!
+
+4. Nie u[G]legaj światu,
+mocy jego złud,
+Światło [D]nieś, Światło [G]nieś!
+Zbawca w niebie nas nagrodzi za nasz trud,
+Światło [D]nieś!
+Światło [G]nieś!
+`
+  },
+  // muz. W.H. Doane | sł. F.J. Crosby (Rescue the perishing)
+  {
+    id: 25,
+    numer: 25,
+    tytul: "Nieś pomoc ginącym",
+    kategoria: "glowny",
+    werset: "A innych w bojaźni ratujcie, wyrywając ich od ognia (Jud 1:23)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [B]Nieś pomoc ginącym,
+[D#]wyrwij z rąk [B]śmierci,
+[F]nieś światło [B]tym,
+których [C7]spowiła [F7]noc.
+[B]Błądzącym drogę wskaż,
+[D#]podnieś u[B]padłych,
+[F]mów o Je[B]zusie,
+co [D#]zba[F]wić ma [B]moc.
+
+Ref. [F]Nieś pomoc [B]ginącym,
+[F]wyrwij z rąk [B]śmierci,
+[D#]Jezus przez łaskę [B]Swą,
+[D#]zba[F]wić ich [B]chce.
+
+2. [B]Choć się wzbraniają wciąż,
+[D#]on jeszcze [B]czeka,
+[F]gdy w łzach po[B]kuty mu [C7]padną do [F7]nóg.
+[B]Jezus każdego chce [D#]przyjąć czło[B]wieka,
+[F]jeśli ten [B]z wiarą po[D#]wie[F]rzy się [B]Mu.
+
+3. [B]Wszelakie serca co [D#]kusiciel [B]zranił,
+[F]On chce uz[B]drowić dać [C7]im pokój [F7]Swój.
+[B]To, co złamane jest,
+[D#]On znów pod[B]niesie,
+[F]by struny [B]co pękły [D#]za[F]brzmiały [B]znów.
+
+4. [B]Nieś pomoc ginącym,
+[D#]rozkaz to [B]Pana,
+[F]On da ci [B]siłę,
+byś [C7]sprostać mu [F7]mógł.
+[B]Gdy dokończymy bój [D#]ziemskiej piel[B]grzymki,
+[F]Pan nas przy[B]wita u [D#]nie[F]bieskich [B]wrót
+`
+  },
+  // Ś.P 213 | muz. W. H. Bradbury | sł. Ch. Elliot (Just as I am)
+  {
+    id: 26,
+    numer: 26,
+    tytul: "Tak jakim jest",
+    kategoria: "glowny",
+    werset: "tego, który przychodzi do mnie, nie wyrzucę precz (Ew. Jana 6,37)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C]Tak, jakim jest nic [G]nie mam, [C]nie,
+Prócz [G]tego, że mnie [F]głos Twój [C]zwie,
+Że krew Twa lała się [F]za mnie;
+Ba[C]ranku Boży, [G]idę [C]już!
+
+2. [C]Tak, jaki jestem,
+[G]pełen [C]wad, Ob[G]darty z niewin[F]ności [C]szat,
+By w serce promyk ła[F]ski wpadł,
+Tak [C]idę już, Ba[G]ranku [C]mój!
+
+3. [C]Tak, jaki jestem,
+[G]pełen [C]skruch, Od[G]waga ma roz[F]wiana [C]w puch;
+W Twej łasce tylko u[F]fa duch,
+Więc [C]idę już, Ba[G]ranku [C]mój!
+
+4. [C]Tak jakim jest Tyś [G]łaskaw [C]mi,
+Prze[G]baczasz i o[F]mywasz [C]z win,
+Dla Twych obietnic wie[F]rzę Ci Ba[C]ranku Boży,
+[G]idę [C]już!
+
+5. [C]Tak, jaki jestem,
+[G]Panie [C]mój, Mi[G]łością Swoją [F]serce [C]zgój,
+Bym wiecznie już pozo[F]stał Twój,
+Ba[C]ranku Boży, [G]idę [C]już!
+`
+  },
+  // Ś.P 253 | muz. C. H. Morris | sł. C. H. Morris (Nearer, still Nearer)
+  {
+    id: 27,
+    numer: 27,
+    tytul: "Bliżej, o bliżej",
+    kategoria: "glowny",
+    werset: "Przybliżcie się do Boga, a On przybliży się do was (Jk 4,8)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C]Bliżej o, [G]bliżej [Am]wznieś [F]mię i [C]tul [F]Do Siebie, [C]Chryste,
+przez [D]radość i [G]ból!
+[C]Trzymaj mię [G]za[C]wsze [F]na sercu [G]swym,
+[C]Sy[F]nu czło[C]wieczy,
+i [G]nocą, i [C]dniem,
+[F]Synu czło[C]wie[D7]czy,
+i [G7]nocą i [C]dniem!
+
+2. [C]Bliżej, o, [G]bliżej!
+[Am]Tu [F]mnie nie [C]stać [F]Na nic,
+co [C]bym Ci, mój [D]Panie,
+mógł [G]dać.
+[C]Ach, tylko [G]ser[C]ce [F]skażone [G]mam;
+[C]Weź [F]je, mój [C]Królu,
+i [G]oczyść je [C]Sam,
+[F]Weź je, mój [C]Kro[D7]lu,
+i [G7]oczyść je [C]Sam!
+
+3. [C]Bliżej, o, [G]bliżej!
+[Am]Po[F]rzucić [C]chcę [F]Wszystko,
+co [C]jeszcze do [D]świata mię [G]rwie,
+[C]Co mi od[G]ry[C]wa [F]łaski Twej [G]dar;
+[C]Świe[F]ckie roz[C]kosze i [G]złudny ich [C]czar,
+[F]Świeckie roz[C]ko[D7]sze i [G7]złudny ich [C]czar.
+
+4. [C]Bliżej, o, [G]bliżej!
+[Am]Me [F]więzy [C]skrusz;
+[F]Niech w nich nie [C]muszę sza[D]motać się [G]już;
+[C]By się Twe [G]ży[C]cie [F]w mym mogło [G]lśnić,
+[C]Bym [F]w Tobie, [C]Jezu,
+praw[G]dziwie mógł [C]żyć,
+[F]Bym w Tobie, [C]Je[D7]zu,
+praw[G7]dziwie mógł [C]żyć!
+`
+  },
+  // Ś.P 285 | muz. L. E. Jones | sł. L. E. Jones (Power in the blood)
+  {
+    id: 28,
+    numer: 28,
+    tytul: "Pragniesz-li przekleństw",
+    kategoria: "glowny",
+    werset: "W Nim mamy odkupienie przez Jego krew, odpuszczenie grzechów (Ef 1,7)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [G]Pragniesz-li przekleństw swych [C]grzechów się [G]zbyć,
+Jest [D]moc w świętej krwi,
+[G]moc w świętej krwi.
+[G]O, pójdź, byś zawsze po[C]kojem mógł [G]żyć Gdyż [D]nas święta oczyszcza [G]krew.
+
+Ref. O, jest moc, moc,
+[C]o przecudna [G]moc W świętej [D]krwi,
+w świętej [G]krwi!
+O, jest moc, moc,
+[C]zwycięstw pełna [G]moc W świętej [D]Zbawicie[D7]lowej [G]krwi!
+
+2. [G]Czy chciałbyś żądz swego [C]ciała się [G]zbyć?
+Jest [D]moc w świętej krwi,
+[G]moc w świętej krwi.
+[G]Z Golgoty krew wszelki [C]brud może [G]zmyć;
+Zwy[D]ciężysz przez moc świętej [G]krwi.
+
+3. [G]Czy chciałbyś bielszym być,
+[C]bielszym niż [G]śnieg?
+Jest [D]moc w świętej krwi,
+[G]moc w świętej krwi.
+[G]Dla serc zbolałych naj[C]lepszy w niej [G]lek;
+O[D]czyszczenie jest w świętej [G]krwi.
+
+4. [G]Czy chcesz z Chrystusem swe [C]życie tu [G]wieść?
+Jest [D]moc w świętej krwi,
+[G]moc w świętej krwi.
+[G]Chcesz-li żyć Panu i [C]chwałę Mu [G]nieść?
+Co[D]dziennie masz siłę w tej [G]krwi.
+`
+  },
+  // Ś.P 297 | muz. P. P. Bliss | sł. H. G. Spafford (When peace like a river)
+  {
+    id: 29,
+    numer: 29,
+    tytul: "Gdy pokój niebieski",
+    kategoria: "glowny",
+    werset: "PAN jest moim działem – mówi moja dusza – dlatego mam w nim nadzieję (Tr 2,34)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. Gdy [C]pokój niebieski Bóg [G]w duszę mi [C]tchnie,
+Choć [Am]burzy za[D]graża mi [G]szał,
+To [C]jednak we [F]wierze pieśń [D]chwały Mu [G]ślę:
+Błogo [C]mi, w Panu [F][G]mam wiecz[C]ny dział!
+
+Ref. Błogo mi, [G]błogo mi,
+[C]błogo [F]mi, W Panu [G]mam wieczny [C]dział!
+
+2. Gdy [C]trwogą śmiertelną przej[G]muje mnie [C]wróg I [Am]grozi mi [D]wciąż jego [G]strzał,
+To [C]wiem, że zło[F]śnika Zba[D]wiciel już [G]zmógł,
+Że zu[C]pełne zwy[F][G]cięstwo [C]mi dał.
+
+3. Ba[C]ranek już zgładził grze[G]chowy dług [C]mój,
+Gdy [Am]za mnie prze[D]kleństwem się [G]stał I [C]za mnie na [F]krzyżu On [D]żywot dał [G]Swój.
+Moja [C]duszo, nie [F][G]żałuj [C]Mu chwał!
+
+4. Już [C]żyję w Chrystusie,
+On [G]gwiazdą jest [C]mą,
+W ciem[Am]nościach nie [D]będę się [G]bał;
+Ni [C]męki ni [F]burze za[D]szkodzić mi [G]śmią,
+W Nim po[C]koju wiecz[F][G]nego [C]mam dział.
+`
+  },
+  // Ś.P 448 | muz. L. Mason | sł. S. F. Adams (Nearer my God to Thee)
+  {
+    id: 30,
+    numer: 30,
+    tytul: "Ku Tobie, Boże mój",
+    kategoria: "glowny",
+    werset: "Nawet kiedy będę szedł doliną cienia śmierci, nie będę bał się złego, bo Ty jesteś ze mną (Ps 23,4)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C]Ku Tobie, [F]Boże mój,
+[C]Ku Tobie [G]wzwyż!
+[C]Przez ciężki [F]życia znój,
+[C]Przez [G]trud i [C]krzyż.
+Choć [F]mi wśród [C]życia dróg Zagładą [F]grozi [G]wróg,
+
+Ref. [C]Ku Tobie, [F]Boże mój,
+[C]Ku [G]Tobie [C]wzwyż!
+
+2. [C]Choć mi w piel[F]grzymki czas [C]I w ciemną [G]noc [C]Za łoże [F]twardy głaż [C]Da [G]złości [C]moc,
+Spocz[F]nę tam [C]błogim snem,
+Wszak zawsze [F]hasłem [G]mym:
+
+3. [C]Choć stromą [F]drogą Bóg [C]Do raju [G]wrót [C]Prowadzi [F]pośród trwóg [C]Swój [G]wierny [C]lud,
+Lecz [F]w górze [C]pieśń tam brzmi Ku Twojej, [F]Zbawco, [G]czci;
+
+4. [C]Nastanie [F]wkrótce dzień [C]Radości, [G]łask;
+[C]Rozproszy [F]nocy cień [C]Wnet [G]słońca [C]blask.
+I [F]ujrzę [C]smutku łez Już osta[F]teczny [G]kres;
+
+5. [C]Choć drogę [F]kryje mrok,
+[C]Choć ciężki [G]skon,
+[C]Kieruję [F]duszy wzrok [C]Przed [G]Ojca [C]tron.
+Zwy[F]cięstwa [C]nucę psalm I niosę [F]pęki [G]palm
+`
+  },
+  // Ś.P 262 | muz. K. Hławiczka | sł. K. Hławiczka
+  {
+    id: 31,
+    numer: 31,
+    tytul: "Królu mój, Królu chwały",
+    kategoria: "glowny",
+    werset: "(...) wszystko uznaję za szkodę wobec doniosłości, jaką ma poznanie Jezusa Chrystusa (Flp 3,8)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [D]Królu mój, Królu [Em]chwały,
+[A]Tyś mój cel, me pra[D]gnienie;
+Jestem [Am]Twój, jestem [Em]cały,
+[A]Twoim każde me [D]tchnienie!
+
+2. [D]Tobie woń sieją [Em]róże,
+[A]Ptasząt wielbią Cię [D]pienia,
+Niech i [Am]ja Tobie [Em]służę [A]Każdą chwilą i[D]stnienia.
+
+3. [D]Chcę się słowem Twym [Em]żywić,
+[A]Tobą żyć dniem i [D]nocą;
+Aż do [Am]krwi się sprze[Em]ciwić,
+[A]Walcząc z grzechem prze[D]mocą.
+
+4. [D]Chcę się wyrzec wszyst[Em]kiego,
+[A]Co do Ciebie nie [D]zbliża,
+Chcę wśród [Am]ludu mo[Em]jego [A]Głosić moc Twego [D]krzyża!
+
+5. [D]Oto jestem, mój [Em]Królu,
+[A]Na Twe czekam roz[D]kazy,
+Nie znam [Am]ofiar,
+ni [Em]bólu, [A]Chcę je pełnić bez [D]zmazy!
+`
+  },
+  // Ś.P 321 | muz. C. Stebbins | sł. A. A. Pollard (Have Thine own way Lord)
+  {
+    id: 32,
+    numer: 32,
+    tytul: "Bądź wola Twoja",
+    kategoria: "glowny",
+    werset: "Nie moja wola, lecz Twoja niech się stanie (Łk 22,42)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [D]Bądź wola [G]Two[D]ja,
+o Panie [A]mój, Skrusz i przekształtuj w obraz mnie [D]Swój!
+Tyś jest garn[G]ca[D]rzem,
+jam gliną [G]Twą,
+Chętnie się [D]poddam,
+[A]byś rządził [D]mną.
+
+2. [D]Bądź wola [G]Two[D]ja,
+o Panie [A]mój, Doświadcz mnie Mistrzu,
+jam uczeń [D]Twój!
+Pragnę w o[G]fie[D]rze złożyć Ci [G]się,
+Ty nad śnieg [D]bielszym [A]Sam uczyń [D]mię!
+
+3. [D]Bądź wola [G]Two[D]ja,
+o Panie [A]mój, Zabierz me troski,
+rany me [D]zgój!
+Słabym, lecz [G]Ty [D]masz dla mnie sił [G]dość;
+Dotknij mnie, [D]ulecz,
+[A]w sercu mym [D]gość!
+
+4. [D]Bądź wola [G]Two[D]ja,
+o Panie [A]mój, Wodą żywota serce me [D]pój!
+Niech mię na[G]peł[D]ni Duch Święty [G]Twój,
+By życia [D]Twego [A]trysł ze mnie [D]zdrój!
+`
+  },
+  // muz. G.M Elridge | sł. G.M. Elridge
+  {
+    id: 33,
+    numer: 33,
+    tytul: "O jakże są szczęśliwi ci",
+    kategoria: "glowny",
+    werset: "I wojska w niebie podążały za Nim na białych koniach, obleczone w cienki len, biały i czysty (Obj 19:14)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [D#]O, jakże [Cm]są szczęśliwi ci,
+co [G#]zwyciężyli [D#]świat [B][Cm]W pokorze wiedli [G#]dobry [D#]bój i [G#]wieniec [D#]im o[G#]biecał [D#]Pan.
+Co [Fm]znieśli [B]życia [D#]znój.
+
+2. [D#]Od bólów, [Cm]trosk odpoczną tam,
+gdzie [G#]już nie będzie [D#]łez.
+[B][Cm]W wieczności ujrzą [G#]Zbawcy [D#]twarz,
+o [G#]śmierci [D#]żądła [G#]twego [D#]kres!
+Pod [Fm]Pana [B]skrzydłem [D#]są.
+
+3. [D#]Ubrani [Cm]w czysty,
+biały len, Ba[G#]ranek wiedzie [D#]ich.
+[B][Cm]Z owoców życia [G#]będą [D#]jeść,
+ze [G#]źródła [D#]życia [G#]będą [D#]pić.
+Zwy[Fm]cięstwa [B]śpiewać [D#]pieśń.
+`
+  },
+  // Ś.P. 546 | muz. J. M. Black | sł. J. M. Black
+  {
+    id: 34,
+    numer: 34,
+    tytul: "Kiedy wieczny dzień zaświta",
+    kategoria: "glowny",
+    werset: "",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C]Kiedy wieczny dzień zaświta,
+a czas już [F]zakończy [C]się,
+Kiedy z grobów Pan zawoła wszystkich [G]Sam,
+Mi[C]liony muszą stanąć przed tron [F]Boga z wszystkich [C]ziem;
+A gdy Swoich Pan [G]zawoła,
+będę [C]tam.
+
+Ref. Gdy Swych wiernych Pan zawoła,
+Gdy Swych [Dm]wiernych Pan za[G]woła,
+Gdy Swych [C]wiernych Pan za[F]woła,
+Przez za[C]sługę mego [G]Zbawcy będę [C]tam.
+
+2. [C]Gdy zapłonie świat płomieniem sądów w strasz[F]nym Pańskim [C]dniu,
+Wrogom Swoim:
+Idźcie precz!
+Pan powie [G]Sam,
+Lecz [C]się mile do tych skłoni,
+co są [F]po prawicy [C]Mu;
+Kiedy ich zawo[G]ła,
+będę także [C]tam.
+
+3. [C]Więc z powagą i pilnością myślmy o [F]dniu Pańskim [C]tym,
+Wypełniajmy to,
+co Pismo mówi [G]nam,
+By[C]śmy mogli prosić:
+„Przyjdź wnet,
+jam go[F]towym sługą [C]Twym!”
+A gdy Swoich Pan [G]zawoła,
+będę [C]tam.
+`
+  },
+  // muz. W. H. Doane | sł. F. J. Crosby
+  {
+    id: 35,
+    numer: 35,
+    tytul: "Nie omijaj mnie",
+    kategoria: "glowny",
+    werset: "Mój Panie, jeśli znalazłem teraz łaskę w Twoich oczach, nie omijaj, proszę swego sługi (Rdz 18:3)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [D]Nie omijaj [G]mnie o [D]Zbawco [A]z serca proszę [D]Cię.
+[D]Kiedy innych [G]zwiesz do [D]Siebie,
+[A]nie omijaj [D]mnie!
+
+Ref. Zbawco, [G]Zbawco [D]z serca proszę [A]Cię,
+[A7][D]Kiedy innych [G]zwiesz do [D]Siebie,
+[A]nie omijaj [D]mnie!
+
+2. [D]W Tobie szukam [G]odpocz[D]nienia,
+[A]gdy przed tronem [D]Twym,
+[D]na kolanach [G]błagam [D]proszę,
+[A]wiarą ożyw [D]mnie!
+
+3. [D]Ufam tylko [G]Twym za[D]sługom,
+[A]szukam tylko [D]Cię,
+[D]ulecz duszę [G]mą zła[D]maną,
+[A]łaską ocal [D]mnie!
+
+4. [D]Ty krynico [G]mej po[D]ciechy,
+[A]ponad życie [D]me,
+[D]któż na ziemi [G]obok [D]Ciebie,
+[A]w niebie jak nie [D]Ty!
+`
+  },
+  // ZPCh 905
+  {
+    id: 36,
+    numer: 36,
+    tytul: "W siną dal",
+    kategoria: "glowny",
+    werset: "Prosimy was też, bracia, (...) pocieszajcie bojaźliwych, podtrzymujcie słabych (1 Tes 5:14)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [Dm]W siną dal, w siną dal,
+w siną dal poleciały żu[A]rawie,
+za polany i las,
+tam gdzie wichry buszują po [Dm]stawie.
+Ale [D]lecieć już im,
+ale lecieć już [D7]im brakło [Gm]siły,
+wszystkie [Dm]przystały więc,
+w środku [A]nocy gdzie mokradła [Dm]były.
+
+2. [Dm]Rano zerwał się szum,
+wszystkie w dal poleciały o[A]chotnie.
+Został jeden już sam,
+na polanie tam brodził sa[Dm]motnie.
+Krzyczał [D]ile miał tchu:
+„O, pomóżcie mi [D7]bracia ja [Gm]proszę,
+nie mam [Dm]w ogóle sił i do [A]nieba się sam już nie [Dm]wznoszę.
+
+3. [Dm]Zawróciły więc znów,
+aby pomóc i łzy brata [A]otrzeć,
+choć wiedziały i to,
+że do celu niełatwo jest [Dm]dotrzeć.
+W niebo [D]wzbiły się znów,
+nad obłoki się [D7]wszystkie u[Gm]niosły.
+One [Dm]na skrzydłach swych,
+brata [A]w podróż daleką po[Dm]niosły.
+
+4. [Dm]Bywa w życiu i tak,
+że odlecisz gdzieś na drogi [A]kręte,
+chociaż dobrze wiesz,
+że przykazania miłości są [Dm]święte.
+No, a [D]los ciężki twój wciąż żartuje i z [D7]ciebie się [Gm]śmieje,
+nie po[Dm]może ci nikt,
+kiedy [A]życie się twoje zach[Dm]wieje.
+
+5. [Dm]O, popatrzcie już dziś,
+ile w świecie tym braci zra[A]nionych,
+oszukanych przez grzech i przez życie bez Boga zmę[Dm]czonych.
+O, po[D]móżcie im dziś i na drogę ży[D7]wota za[Gm]proście,
+do Je[Dm]zusa wy ich w swych mo[A]dlitwach codziennie za[Dm]noście
+`
+  },
+  // Ś.P 416 | muz. C. C. Converse | sł. J. Scriven
+  {
+    id: 37,
+    numer: 37,
+    tytul: "Przyjacielem naszym",
+    kategoria: "glowny",
+    werset: "Nie troszczcie się o nic, ale we wszystkim w modlitwie i błaganiach (...) powierzcie prośby wasze Bogu (Flp 4:6)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C]Przyjacielem naszym [F]Jezus [C]Jak wspaniałym,
+wiernym [G]On!
+[C]Z Ojcem Swoim nas po[F]jednał [C]I z szatańskich [G]wyrwał [C]szpon.
+[G]Któż to może wypo[C]wiedzieć,
+[F]Ile łask tracimy [G]tu,
+[C]Gdy modlitwę zanie[F]dbamy,
+[C]Nie u[G]fając szczerze [C]Mu.
+
+2. [C]Gdy nam wrogie moce [F]grożą,
+[C]Koło nas tu burza [G]dmie,
+[C]Nie musimy drzeć w bo[F]jażni,
+[C]Gdy modlimy [G]z wiarą [C]się.
+[G]Jezus wiernym się o[C]każe,
+[F]Pomoc pewną zsyła [G]nam;
+[C]On potężnym jest Wy[F]bawcą [C]I do [G]próśb się skłania [C]Sam.
+
+3. [C]Gdy nas smutki,
+troski [F]dręczą [C]Dniem i nocą w każdy [G]czas,
+[C]Gdy ufamy, gdy wo[F]łamy,
+[C]Jezus wyra[G]tuje [C]nas.
+[G]Gdy nas zdradzą przyja[C]ciele,
+[F]Wznośmy głos przed łaski [G]tron,
+[C]Pan nas nigdy nie o[F]puści,
+[C]Wiernym [G]był i będzie [C]On!
+`
+  },
+  // ZPCh 890
+  {
+    id: 38,
+    numer: 38,
+    tytul: "Chóry anielskie",
+    kategoria: "glowny",
+    werset: "Chwalcie go, wszyscy jego aniołowie; chwalcie go, wszystkie jego zastępy (Ps 148, 2)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [Dm]Chóry anielskie w niebie śpie[A7]wają,
+Bogu od[Gm]da[A7]ją chwałę i [Dm]cześć,
+chwałę i [D7]cześć.
+Na wieki [Gm]chwa[C]ła,
+na wieki [F]chwa[C][Dm]ła,
+Bogu wiecz[Gm]nemu,
+[A7]chwała i [Dm]cześć,
+chwała i cześć!
+
+Ref. Na wieki [Gm]chwa[C]ła,
+na wieki [F]chwa[C][Dm]ła,
+Bogu wiecz[Gm]nemu,
+[A7]chwała i [Dm]cześć.
+
+2. [Dm]Z anielskim śpiewem duch pragnie po[A7]łączyć się,
+w chórze zba[Gm]wionych [A7]dusz przez Pańską [Dm]krew,
+przez Pańską [D7]krew i jedy[Gm]ne[C]mu,
+Bogu ży[F]we[C][Dm]mu, serce wciąż [Gm]śpiewa pieśń [A7]chwały i [Dm]czci,
+chwały i czci!
+
+3. [Dm]Tutaj na ziemi tej,
+Kościół wciąż [A7]zmaga się,
+do nieba [Gm]duch się [A7]rwie,
+by z Oblu[Dm]bieńcem [D7]być.
+Przyjdź Panie [Gm]Jezu [C]nasz,
+czeka nie[F]wias[C]ta [Dm]Twa i Tobie [Gm]śpiewa psalm [A7]chwały i [Dm]czci,
+chwały i czci!
+
+4. [Dm]Godzien najwyższej czci,
+Boży Kró[A7]lewski Syn,
+cudny nasz [Gm]Chrystus [A7]Pan,
+czeka nas [Dm]w niebie [D7]tam.
+Więc jedy[Gm]ne[C]mu,
+Bogu ży[F]we[C][Dm]mu, niech z serca [Gm]płynie wciąż [A7]chwała i [Dm]cześć,
+chwała i cześć!
+`
+  },
+  // © Copyright 2023 Acapelridge Autor zezwala na nieodpłatny uzytek prywatny i w zgromadzeniach | muz. G.M. Elridge | sł. G.M. Elridge
+  {
+    id: 39,
+    numer: 39,
+    tytul: "Gdy ma dusza",
+    kategoria: "glowny",
+    werset: "Podobnie i Duch (...) wstawia się za nami w niewysłowionych westchnieniach (Rz 8:26)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [F#]Gdy ma dusza uciś[D#m]niona,
+a me [H]oczy lśnią od [C#]łez,
+kiedy [G#m]ręce w górę [D#m]wznoszę,
+wołam [H]Panie wspomóż [C#]mię,
+
+Ref. Usłysz [F#]Ojcze me [D#m]wołanie,
+ty ból [H]mego serca [C#]znasz.
+Cały [F#]smutek mój wi[D#m]działeś,
+Usłysz [H]głos mój je[C#]szcze [F#]raz.
+
+2. [F#]Jakże żyć mam na tej [D#m]ziemi,
+gdy mi [H]nieraz braknie [C#]sił?
+Jak sło[G#m]wami mam o[D#m]kreślić,
+mojej [H]duszy cały [C#]żal?
+
+3. [F#]Daj mi proszę,
+Swego [D#m]Ducha, by po[H]cieszał,
+wzmacniał [C#]mnie.
+Aby [G#m]słyszał me west[D#m]chnienia,
+bez słów [H]za mną wstawiał [C#]się.
 `
   },
 

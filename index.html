@@ -37,6 +37,9 @@
   .search{width:100%;padding:1rem 3rem;font-size:1.05rem;border-radius:.9rem;border:2px solid var(--line);background:var(--card);color:var(--ink)}
   .search:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 25%,transparent)}
   .num{display:grid;place-items:center;min-width:3rem;height:3rem;padding:0 .55rem;border-radius:.65rem;background:var(--primary);color:var(--hl);font-family:Merriweather,Georgia,serif;font-weight:900;font-size:1.25rem;border:2px solid var(--gold);flex:none}
+  .num.long{font-size:.85rem;padding:0 .4rem}
+  .num.big.long{font-size:1.25rem}
+  .werset .wv+.wv{margin-top:.55rem}
   .num.big{min-width:4rem;height:4rem;font-size:1.9rem;border-radius:.85rem}
   .row{display:flex;align-items:center;gap:.9rem;padding:.7rem .9rem;background:var(--card);border:1px solid var(--line);border-radius:.85rem;margin-bottom:.5rem;color:var(--ink);text-decoration:none}
   .row:hover,.row:active{border-color:var(--gold);background:var(--soft)}
@@ -197,6 +200,7 @@
 const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s), root=document.documentElement;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const LS={get:(k,d)=>{try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const lab=p=>p.numerLabel||String(p.numer);
 const norm=s=>s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const strip=t=>t.replace(/\[[^\]]*\]/g,'');
 PIESNI.forEach(p=>{p._t=norm(p.tytul);p._n=norm(p.tytul+' '+strip(p.tekst))});
@@ -235,9 +239,9 @@ function renderList(){
     else if(toks.every(t=>p._t.includes(t)))s=1;
     else if(isNum&&String(p.numer).startsWith(qn))s=2;
     else if(toks.every(t=>p._n.includes(t)))s=3;
-    return {p,s}}).filter(x=>x.s<99).sort((a,b)=>a.s-b.s||a.p.numer-b.p.numer||a.p.tytul.localeCompare(b.p.tytul,'pl'));
+    return {p,s}}).filter(x=>x.s<99).sort((a,b)=>a.s-b.s||a.p.numer-b.p.numer||String(a.p.numerLabel||'').localeCompare(String(b.p.numerLabel||''))||a.p.tytul.localeCompare(b.p.tytul,'pl'));
   $('#count').textContent=q?`Znaleziono: ${items.length}`:`Pieśni: ${items.length}`;
-  $('#list').innerHTML=items.length?items.map(({p})=>`<a class="row" href="#/${encodeURIComponent(p.id)}"><span class="num">${p.numer}</span><span class="t flex-1">${esc(p.tytul)}</span>${p.audio?'<span title="Podkład audio" style="color:var(--gold)">♪</span>':''}</a>`).join(''):`<div class="empty">${q?`Brak pieśni pasujących do „${esc(S.q)}”.`:`Pieśni z „${TITLES[S.book]}” pojawią się tu wkrótce.`}</div>`;
+  $('#list').innerHTML=items.length?items.map(({p})=>`<a class="row" href="#/${encodeURIComponent(p.id)}"><span class="num${String(lab(p)).length>3?' long':''}">${esc(lab(p))}</span><span class="t flex-1">${esc(p.tytul)}</span>${p.audio?'<span title="Podkład audio" style="color:var(--gold)">♪</span>':''}</a>`).join(''):`<div class="empty">${q?`Brak pieśni pasujących do „${esc(S.q)}”.`:`Pieśni z „${TITLES[S.book]}” pojawią się tu wkrótce.`}</div>`;
   $('#qx').hidden=!S.q;
 }
 $('#q').oninput=e=>{S.q=e.target.value;renderList()};
@@ -279,16 +283,17 @@ function bodyHTML(p,chords){
 }
 function renderSong(){
   const p=PIESNI.find(x=>x.id===S.id);if(!p)return;
-  $('#sNum').textContent=p.numer;$('#sTitle').textContent=p.tytul;document.title=`${p.numer}. ${p.tytul} – Pieśni Chwały`;
+  const nl=String(lab(p));$('#sNum').textContent=nl;$('#sNum').classList.toggle('long',nl.length>3);$('#sTitle').textContent=p.tytul;document.title=`${lab(p)}. ${p.tytul} – Pieśni Chwały`;
   $$('.vtab').forEach(t=>t.setAttribute('aria-selected',t.dataset.view===S.view));
   const nuty=S.view==='nuty',ak=S.view==='akordy',body=$('#body');
   $('#tools').hidden=nuty;$('#trGrp').hidden=!ak;if(nuty)asStop();
   $$('#capoGrp button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.capo===S.capo));
   $('#fsv').textContent=S.fs;body.classList.toggle('ak',ak);
-  const wv=$('#werset'),wm=(p.werset||'').trim().match(/^([\s\S]*?)\s*(?:\(([^()]*)\))?$/);
-  wv.hidden=nuty||!wm||!wm[1];
-  if(!wv.hidden){wv.style.setProperty('--fs',S.fs+'px');
-    wv.innerHTML=`<span>„${esc(wm[1].replace(/^[„"“”]+|[„"“”]+$/g,''))}”</span>`+(wm[2]?` <span class="ref">(${esc(wm[2])})</span>`:'')}
+  const wv=$('#werset'),wl=[].concat(p.werset||[]).map(x=>String(x).trim()).filter(Boolean);
+  const wh=wl.map(t=>{const m=t.match(/^([\s\S]*?)\s*(?:\(([^()]*)\))?$/);
+    return m&&m[1]?`<div class="wv"><span>„${esc(m[1].replace(/^[„"“”]+|[„"“”]+$/g,''))}”</span>`+(m[2]?` <span class="ref">(${esc(m[2])})</span>`:'')+'</div>':''}).join('');
+  wv.hidden=nuty||!wh;
+  if(!wv.hidden){wv.style.setProperty('--fs',S.fs+'px');wv.innerHTML=wh}
   body.style.setProperty('--fs',S.fs+'px');
   if(nuty){
     body.style.removeProperty('--fs');
@@ -324,7 +329,7 @@ function loadAudio(p){
   au.pause();
   if(!p||!(p.audio||'').trim()){au.removeAttribute('src');au.load();$('#player').hidden=true;document.body.classList.remove('hp');return}
   au.src=p.audio;au.defaultPlaybackRate=au.playbackRate=SP[si];au.preservesPitch=true;
-  $('#pt').textContent=`${p.numer}. ${p.tytul}`;$('#seek').value=0;$('#clock').textContent='0:00';$('#pp').textContent='▶';
+  $('#pt').textContent=`${lab(p)}. ${p.tytul}`;$('#seek').value=0;$('#clock').textContent='0:00';$('#pp').textContent='▶';
   $('#player').hidden=false;document.body.classList.add('hp');
 }
 $('#pp').onclick=()=>au.paused?au.play().catch(()=>{}):au.pause();

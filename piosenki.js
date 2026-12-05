@@ -1476,6 +1476,66 @@ bez słów [H]za mną wstawiał [C#]się.
 `
   },
 
+  // sł. i muz. G.M. Elridge
+  {
+    id: 40,
+    numer: 40,
+    tytul: "Przyjdzie kiedyś taki dzień",
+    kategoria: "glowny",
+    werset: "I otrze Bóg wszelką łzę z ich oczu (Obj 21:4)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [C]Przyjdzie kiedyś taki [Em]dzień, gdy ob[F]jawi [C]się wśród [G]chwał. [C]Zniknie strachu wszelki [Em]cień, wszelki [F]ból ustanie [G]tam! I go [C]ujrzę twarzą [Em]w twarz i ja[F]kim jest [C]poznam [G]Go. On mą [C]wszelką otrze [Em]łzę, gdy o[F]dejdę [C]w dom.
+
+2. [C]Przyjdzie kiedyś taki [Em]dzień, choć nie[F]godny [C]jestem [G]ja, [C]że zobaczę chwałę [Em]Twą, Tobie [F]śpiewał pieśni [G]chwał. Wtedy [C]całą moją [Em]cześć, złożę [F]Zbawco [C]przed Twój [G]tron. Gdy mą [C]wszelką otrzesz [Em]łzę, gdy o[F]dejdę [C]w dom.
+
+3. [C]Jeśli przyjdzie próby [Em]dzień, i Twej [F]obec[C]ności [G]brak, [C]Zbawco nie opuszczaj [Em]mnie, Jezu, [F]proszę przy mnie [G]stań! Ufam [C]obietnicom [Em]Twym, i wiem, [F]że nie [C]jestem [G]sam. Że mą [C]wszelką otrzesz [Em]łzę i o[F]dejdę [C]w dom.
+`
+  },
+
+  // mel. New Britain | sł. J. Newton | ZPCH 1040, GW 198, W 17
+  {
+    id: 41,
+    numer: 41,
+    tytul: "Cudowna Boża łaska",
+    kategoria: "glowny",
+    werset: "Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga (Ef 2:8)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [D]Cudowna Boża [G]łaska [D]ta zba[Bm]wiła [D]z grzechów [A]mnie. Zgu[D]biony nędzny [G]byłem [D]ja, lecz [Bm]teraz [D]cieszę [A]się.[D]
+
+2. [D]Ta łaska wlała [G]Boży [D]strach w ka[Bm]mienne [D]serce [A]me. I [D]wtedy zobaczyłem [G]w łzach, [D]żem [Bm]na przepaści [D]dnie.[A][D]
+
+3. [D]Lecz łaska podźwignęła [G]mnie [D]i nap[Bm]rzód [D]wiedzie [A]wciąż. Przez [D]ciemne i burzliwe [G]dnie, [D]tam [Bm]gdzie Ojcowski [D]dom.[A][D]
+
+4. [D]O, Boże dzięki, [G]dzięki [D]Ci, za [Bm]cudną [D]łaskę [A]Twą. Do [D]nóg Twych padam w kornej [G]czci, [D]nie[Bm]biosa [D]chwałą [A]brzmią.[D]
+`
+  },
+
+  // muz. D. B. Towner | sł. J. H. Johnston | ŚP 109
+  {
+    id: 42,
+    numer: 42,
+    tytul: "Łaski wspaniałej",
+    kategoria: "glowny",
+    werset: "Jak grzech zakrólował w śmierci, tak i łaska (...) ku życiu wiecznemu przez Jezusa Chrystusa, Pana naszego (Rz 5:21)",
+    audio: "",
+    pdf: "",
+    tekst: `
+1. [G]Łaski wspania[D]łej się [G]stru[D]mień [G]zlał, [D]Większej nad [D7]grzech nasz, [G]nad Boży gniew, Z wzgórza Gol[D]goty, gdzie [G]Ksią[D]żę [Em]chwał [Am]Jako Baranek Swą [D]przelał [G]krew.
+
+Ref. [G]Łaska, [C]ła[G]ska [D]Podnieść, oczyścić i [G]dzi[C]siaj [G]chce. Łaska, [C]ła[G]ska [Am]Większa niż wszystkie prze[D7]stępstwa [G]me!
+
+2. [G]Głębia rozpa[D]czy i [G]grze[D]chów [G]chłód [D]Duszy bez[D7]miarem [G]grożą tu strat. Łaska ta, [D]głębsza od [G]mo[D]rza [Em]wód, [Am]W krzyżu wskazuje ra[D]tunku [G]ślad.
+
+3. [G]Nie da się u[D]kryć tych [G]ciem[D]nych [G]plam; [D]Któż może [D7]pomóc, [G]z duszy je zmyć? Patrz! Purpu[D]rowy trysł [G]stru[D]mień [Em]tam, [Am]Możesz dziś bielszym niż [D]śnieg już [G]być!
+
+4. [G]Łaski tej cud[D]nej wciąż [G]pło[D]nie [G]żar [D]Wszystkim, co [D7]wierzą; [G]Dziś łaski czas! Przyjmij więc [D]wiarą ten [G]Pań[D]ski [Em]dar, [Am]Byś się mógł z Panem po[D]łączyć [G]raz!
+`
+  },
+
   // Ś.P. 737
   {
     id: "roza-1",
